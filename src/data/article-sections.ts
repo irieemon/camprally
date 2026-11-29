@@ -22,6 +22,20 @@ export interface CustomSection {
 }
 
 export const ARTICLE_CUSTOM_SECTIONS: Record<string, CustomSection[]> = {
+  "rent-vs-buy-camping-gear": [
+    {
+      type: "product-grid",
+      title: "Rent vs Buy Camping Gear — What to Borrow First and What to Own — Quick Comparison",
+      items: [
+        { label: "LifeStraw Personal Water Filter for Hiking", category: "", icon: "🏕️", asin: "B006QF3TW4", link: "https://www.amazon.com/dp/B006QF3TW4?tag=camprally-20" },
+        { label: "Fiskars X7 Small Hatchet Axe 14\"", category: "", icon: "🏕️", asin: "B0002YTO7E", link: "https://www.amazon.com/dp/B0002YTO7E?tag=camprally-20" },
+        { label: "Travel Utensils with Case", category: "", icon: "🏕️", asin: "B0CGV18G25", link: "https://www.amazon.com/dp/B0CGV18G25?tag=camprally-20" },
+        { label: "Mini First Aid Kit", category: "", icon: "🏕️", asin: "B0DB794BKQ", link: "https://www.amazon.com/dp/B0DB794BKQ?tag=camprally-20" },
+        { label: "DUDE Wipes Unscented Adult Flushable Wet Wipes", category: "", icon: "🏕️", asin: "B010NE2XPC", link: "https://www.amazon.com/dp/B010NE2XPC?tag=camprally-20" },
+        { label: "SZHLUX Camping Hammock Double & Single Portable Hammocks", category: "", icon: "🏕️", asin: "B09VGNJTPW", link: "https://www.amazon.com/dp/B09VGNJTPW?tag=camprally-20" },
+      ]
+    },
+  ],
   "how-to-sleep-better-camping": [
     {
       type: "product-grid",
