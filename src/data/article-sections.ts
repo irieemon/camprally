@@ -22,6 +22,20 @@ export interface CustomSection {
 }
 
 export const ARTICLE_CUSTOM_SECTIONS: Record<string, CustomSection[]> = {
+  "best-camping-coolers-with-wheels": [
+    {
+      type: "product-grid",
+      title: "Best Wheeled Camping Coolers — Rolling Cold Storage That Survives Gravel — Quick Comparison",
+      items: [
+        { label: "YETI Tundra Haul Portable Wheeled Cooler", category: "", icon: "🏕️", asin: "B0842C5WVB", link: "https://www.amazon.com/dp/B0842C5WVB?tag=camprally-20" },
+        { label: "Igloo Tag Along Too Coolers", category: "", icon: "🏕️", asin: "B0GH3PX1VN", link: "https://www.amazon.com/dp/B0GH3PX1VN?tag=camprally-20" },
+        { label: "RTIC 72 QT Ultra-Light Wheeled Hard Cooler", category: "", icon: "🏕️", asin: "B0FV973WL5", link: "https://www.amazon.com/dp/B0FV973WL5?tag=camprally-20" },
+        { label: "Titan Zipperless HardBody Cooler", category: "", icon: "🏕️", asin: "B0BLM3MK31", link: "https://www.amazon.com/dp/B0BLM3MK31?tag=camprally-20" },
+        { label: "Coleman Chiller 9/16/30/48/60qt Cooler", category: "", icon: "🏕️", asin: "B0GFP3WZ74", link: "https://www.amazon.com/dp/B0GFP3WZ74?tag=camprally-20" },
+        { label: "Igloo Hard Cooler", category: "", icon: "🏕️", asin: "B08G56RPVG", link: "https://www.amazon.com/dp/B08G56RPVG?tag=camprally-20" },
+      ]
+    },
+  ],
   "rent-vs-buy-camping-gear": [
     {
       type: "product-grid",

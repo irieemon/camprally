@@ -153,6 +153,7 @@ export const HERO_IMAGES: Record<string, string> = {
   "camping-budget-breakdown": "/images/heroes/camping-budget-breakdown.jpg",
   "how-to-sleep-better-camping": "/images/heroes/how-to-sleep-better-camping.jpg",
   "rent-vs-buy-camping-gear": "/images/heroes/rent-vs-buy-camping-gear.jpg",
+  "best-camping-coolers-with-wheels": "/images/heroes/best-camping-coolers-with-wheels.jpg",
   default: "https://images.unsplash.com/photo-1598507690808-57594afea85f?w=1200&q=80",
 };
 
