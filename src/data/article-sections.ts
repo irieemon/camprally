@@ -22,6 +22,20 @@ export interface CustomSection {
 }
 
 export const ARTICLE_CUSTOM_SECTIONS: Record<string, CustomSection[]> = {
+  "best-microspikes-traction-cleats": [
+    {
+      type: "product-grid",
+      title: "Best Budget Microspikes and Traction Cleats for Winter Trails — Quick Comparison",
+      items: [
+        { label: "Kahtoola MICROspikes Ghost Footwear Traction for Winter", category: "", icon: "🏕️", asin: "B0F8YKD6MG", link: "https://www.amazon.com/dp/B0F8YKD6MG?tag=camprally-20" },
+        { label: "ICETRAX V3 Tungsten Crampons", category: "", icon: "🏕️", asin: "B07ZJP9GG4", link: "https://www.amazon.com/dp/B07ZJP9GG4?tag=camprally-20" },
+        { label: "Kahtoola MICROspikes Footwear Traction for Winter", category: "", icon: "🏕️", asin: "B00RXXJ0V2", link: "https://www.amazon.com/dp/B00RXXJ0V2?tag=camprally-20" },
+        { label: "Kahtoola 1st Gen NANOspikes Footwear Traction for ICY Winter", category: "", icon: "🏕️", asin: "B08D675YK3", link: "https://www.amazon.com/dp/B08D675YK3?tag=camprally-20" },
+        { label: "Kahtoola EXOspikes Footwear Traction for Winter Hiking", category: "", icon: "🏕️", asin: "B08C2GMD6L", link: "https://www.amazon.com/dp/B08C2GMD6L?tag=camprally-20" },
+        { label: "Hillsound Trail Crampon I Ice Cleat Traction System", category: "", icon: "🏕️", asin: "B004BNF2UU", link: "https://www.amazon.com/dp/B004BNF2UU?tag=camprally-20" },
+      ]
+    },
+  ],
   "best-camping-coolers-with-wheels": [
     {
       type: "product-grid",
