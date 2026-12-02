@@ -1399,12 +1399,12 @@
     "B0C7WHRQ4Y": {
       "verdict": "LIVE",
       "title": "Dog Water Bottle Portable with Food Container & Filter for Travel #08 Dark Green 10oz",
-      "checkedAt": "2026-11-25T11:37:00.206Z",
-      "price": "$11.98",
-      "priceValue": 11.98,
+      "checkedAt": "2026-12-02T14:00:00.673Z",
+      "price": "$14.98",
+      "priceValue": 14.98,
       "rating": 4.7,
-      "ratingsTotal": 8323,
-      "priceCheckedAt": "2026-11-25T11:37:00.206Z",
+      "ratingsTotal": 8344,
+      "priceCheckedAt": "2026-12-02T14:00:00.673Z",
       "priceSource": "canopy"
     },
     "B08925JCB9": {
@@ -5855,14 +5855,14 @@
     },
     "B07H4H7MKR": {
       "verdict": "LIVE",
-      "title": "Cimkiz Crampons Ice Cleats Traction Snow Grips for Boots Shoes Women Men Anti Slip 19 Stainless Steel Spikes Safe Protect for Hiking Fishing Walking Climbing Mountaineering Large Black",
-      "checkedAt": "2026-12-02T11:37:00.217Z",
+      "title": "Cimkiz Crampons Ice Cleats Traction Snow Grips for Boots Shoes Women Men Anti Slip 19 Stainless Steel Spikes Safe Protect for Hiking Fishing Walking Climbing Mountaineering",
+      "checkedAt": "2026-12-02T14:00:58.682Z",
       "price": "$23.99",
       "priceValue": 23.99,
       "rating": 4.6,
       "ratingsTotal": 13156,
-      "priceCheckedAt": "2026-12-02T11:37:00.217Z",
-      "priceSource": "canopy"
+      "priceCheckedAt": "2026-12-02T14:00:58.682Z",
+      "priceSource": "canopy-search"
     },
     "B07G977481": {
       "verdict": "LIVE",
@@ -6060,6 +6060,61 @@
       "rating": 4.7,
       "ratingsTotal": 955,
       "priceCheckedAt": "2026-12-01T14:01:15.399Z",
+      "priceSource": "canopy-search"
+    },
+    "B07W4S9SYD": {
+      "verdict": "LIVE",
+      "title": "Tubbs Mountianeer",
+      "checkedAt": "2026-12-02T14:00:58.682Z",
+      "price": "$289.95",
+      "priceValue": 289.95,
+      "rating": 4.8,
+      "ratingsTotal": 120,
+      "priceCheckedAt": "2026-12-02T14:00:58.682Z",
+      "priceSource": "canopy-search"
+    },
+    "B07W7N3H9Z": {
+      "verdict": "LIVE",
+      "title": "MSR Lightning Ascent",
+      "checkedAt": "2026-12-02T14:00:58.682Z",
+      "price": "$399.95",
+      "priceValue": 399.95,
+      "rating": 4.7,
+      "ratingsTotal": 157,
+      "priceCheckedAt": "2026-12-02T14:00:58.682Z",
+      "priceSource": "canopy-search"
+    },
+    "B087WDXJS4": {
+      "verdict": "LIVE",
+      "title": "Tubbs, Wayfinder Snowshoe - Men's",
+      "checkedAt": "2026-12-02T14:00:58.682Z",
+      "price": "$189.95",
+      "priceValue": 189.95,
+      "rating": 4.6,
+      "ratingsTotal": 111,
+      "priceCheckedAt": "2026-12-02T14:00:58.682Z",
+      "priceSource": "canopy-search"
+    },
+    "B076JD9P2Z": {
+      "verdict": "LIVE",
+      "title": "G2 21/25/30/36 Inches Light Weight Snowshoes with Trekking Poles, Tote Bag, Special EVA Padded Ratchet Binding, Heel Lift, Toe Box(6 Colors Available)",
+      "checkedAt": "2026-12-02T14:00:58.682Z",
+      "price": "$99.99",
+      "priceValue": 99.99,
+      "rating": 4.5,
+      "ratingsTotal": 1121,
+      "priceCheckedAt": "2026-12-02T14:00:58.682Z",
+      "priceSource": "canopy-search"
+    },
+    "B076VW9276": {
+      "verdict": "LIVE",
+      "title": "Wildhorn Outfitters Sawtooth Snow Shoes Women, Mens, and Youth. Fully Adjustable Snowshoes Bindings, Lightweight Material, Hard Pack Grip Teeth",
+      "checkedAt": "2026-12-02T14:00:58.682Z",
+      "price": "$106.08",
+      "priceValue": 106.08,
+      "rating": 4.5,
+      "ratingsTotal": 1031,
+      "priceCheckedAt": "2026-12-02T14:00:58.682Z",
       "priceSource": "canopy-search"
     }
   }

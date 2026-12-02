@@ -22,6 +22,20 @@ export interface CustomSection {
 }
 
 export const ARTICLE_CUSTOM_SECTIONS: Record<string, CustomSection[]> = {
+  "best-budget-snowshoes": [
+    {
+      type: "product-grid",
+      title: "Best Budget Snowshoes for Beginners — Quick Comparison",
+      items: [
+        { label: "Tubbs Mountianeer", category: "", icon: "🏕️", asin: "B07W4S9SYD", link: "https://www.amazon.com/dp/B07W4S9SYD?tag=camprally-20" },
+        { label: "MSR Lightning Ascent", category: "", icon: "🏕️", asin: "B07W7N3H9Z", link: "https://www.amazon.com/dp/B07W7N3H9Z?tag=camprally-20" },
+        { label: "Cimkiz Crampons Ice Cleats Traction Snow Grips for Boots", category: "", icon: "🏕️", asin: "B07H4H7MKR", link: "https://www.amazon.com/dp/B07H4H7MKR?tag=camprally-20" },
+        { label: "Tubbs, Wayfinder Snowshoe - Men's", category: "", icon: "🏕️", asin: "B087WDXJS4", link: "https://www.amazon.com/dp/B087WDXJS4?tag=camprally-20" },
+        { label: "G2 21/25/30/36 Inches Light Weight Snowshoes with Trekking", category: "", icon: "🏕️", asin: "B076JD9P2Z", link: "https://www.amazon.com/dp/B076JD9P2Z?tag=camprally-20" },
+        { label: "Wildhorn Outfitters Sawtooth Snow Shoes Women", category: "", icon: "🏕️", asin: "B076VW9276", link: "https://www.amazon.com/dp/B076VW9276?tag=camprally-20" },
+      ]
+    },
+  ],
   "best-microspikes-traction-cleats": [
     {
       type: "product-grid",
