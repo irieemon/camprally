@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-01T14:00:00.106Z",
-  "finishedAt": "2026-12-01T14:03:58.744Z",
+  "startedAt": "2026-12-02T14:00:00.110Z",
+  "finishedAt": "2026-12-02T14:07:13.622Z",
   "outcome": "published",
   "priceClaims": "ok",
   "deadLinks": [
@@ -33,14 +33,19 @@
       "replacement": null
     }
   ],
+  "reviewDegraded": {
+    "answered": 2,
+    "asked": 3,
+    "seats": "MiniMax-M3 flag-low, claude-opus-5-5 pass, gemini-3.6-flash no-answer"
+  },
   "pull": {
     "status": "up-to-date"
   },
-  "slug": "best-microspikes-traction-cleats",
-  "commit": "1990389",
+  "slug": "best-budget-snowshoes",
+  "commit": "dcd9985",
   "pushed": true,
   "deployVerified": true,
-  "deploy": "not live yet (serving c68ca67, expected 1990389) — 600s left\nnot live yet (serving c68ca67, expected 1990389) — 584s left\nnot live yet (serving c68ca67, expected 1990389) — 569s left\ndeploy verified after 4 attempt(s): serving 1990389 · home HTTP 200",
+  "deploy": "not live yet (serving 313d7e8, expected dcd9985) — 599s left\nnot live yet (serving 313d7e8, expected dcd9985) — 584s left\ndeploy verified after 3 attempt(s): serving dcd9985 · home HTTP 200",
   "indexNow": {
     "ok": true,
     "status": 200,
@@ -48,7 +53,7 @@
   },
   "pinned": {
     "ok": true,
-    "id": "1152569729677324662"
+    "id": "1152569729677402778"
   },
-  "remaining": 19
+  "remaining": 18
 }

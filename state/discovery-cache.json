@@ -25551,5 +25551,196 @@
         "ratingsTotal": 1085
       }
     ]
+  },
+  "snowshoes|1|": {
+    "term": "snowshoes",
+    "min": 1,
+    "fetchedAt": "2026-12-02T14:00:53.122Z",
+    "results": [
+      {
+        "asin": "B07W4S9SYD",
+        "title": "Tubbs Mountianeer",
+        "price": "$289.95",
+        "priceValue": 289.95,
+        "rating": 4.8,
+        "ratingsTotal": 120
+      },
+      {
+        "asin": "B07W7N3H9Z",
+        "title": "MSR Lightning Ascent",
+        "price": "$399.95",
+        "priceValue": 399.95,
+        "rating": 4.7,
+        "ratingsTotal": 157
+      },
+      {
+        "asin": "B07H4H7MKR",
+        "title": "Cimkiz Crampons Ice Cleats Traction Snow Grips for Boots Shoes Women Men Anti Slip 19 Stainless Steel Spikes Safe Protect for Hiking Fishing Walking Climbing Mountaineering",
+        "price": "$23.99",
+        "priceValue": 23.99,
+        "rating": 4.6,
+        "ratingsTotal": 13156
+      },
+      {
+        "asin": "B087WDXJS4",
+        "title": "Tubbs, Wayfinder Snowshoe - Men's",
+        "price": "$189.95",
+        "priceValue": 189.95,
+        "rating": 4.6,
+        "ratingsTotal": 111
+      },
+      {
+        "asin": "B076JD9P2Z",
+        "title": "G2 21/25/30/36 Inches Light Weight Snowshoes with Trekking Poles, Tote Bag, Special EVA Padded Ratchet Binding, Heel Lift, Toe Box(6 Colors Available)",
+        "price": "$99.99",
+        "priceValue": 99.99,
+        "rating": 4.5,
+        "ratingsTotal": 1121
+      },
+      {
+        "asin": "B076VW9276",
+        "title": "Wildhorn Outfitters Sawtooth Snow Shoes Women, Mens, and Youth. Fully Adjustable Snowshoes Bindings, Lightweight Material, Hard Pack Grip Teeth",
+        "price": "$106.08",
+        "priceValue": 106.08,
+        "rating": 4.5,
+        "ratingsTotal": 1031
+      },
+      {
+        "asin": "B0DHRJT6G2",
+        "title": "Winter Snow Boots for Women: Warm Fur Lined Lightweight Ankle Booties",
+        "price": "$32.99",
+        "priceValue": 32.99,
+        "rating": 4.5,
+        "ratingsTotal": 607
+      },
+      {
+        "asin": "B0B5B6KSCC",
+        "title": "MSR Evo Trail",
+        "price": "$179.95",
+        "priceValue": 179.95,
+        "rating": 4.5,
+        "ratingsTotal": 151
+      },
+      {
+        "asin": "B07H7JVN1F",
+        "title": "Yukon Charlie's Youth Aluminum Snowshoe",
+        "price": "$51.17",
+        "priceValue": 51.17,
+        "rating": 4.5,
+        "ratingsTotal": 126
+      },
+      {
+        "asin": "B091DPSFYN",
+        "title": "G2 16 Inch Kids Snowshoes Set with Trekking Poles, Snow Baskets, Storage Bag, Fast Ratchet Binding Design, for Child Youth Boys and Girls(Blue/Orange)",
+        "price": "$68.99",
+        "priceValue": 68.99,
+        "rating": 4.5,
+        "ratingsTotal": 117
+      },
+      {
+        "asin": "B09MZNQQ5K",
+        "title": "Cascade Mountain Tech Lightweight Aluminum Frame Snowshoe Set",
+        "price": "$114.99",
+        "priceValue": 114.99,
+        "rating": 4.5,
+        "ratingsTotal": 94
+      },
+      {
+        "asin": "B012VPH77K",
+        "title": "MSR Evo Ascent Backcountry & Mountaineering Snowshoes, 22 Inch Pair",
+        "price": "$264.96",
+        "priceValue": 264.96,
+        "rating": 4.5,
+        "ratingsTotal": 92
+      },
+      {
+        "asin": "B09QC6VZV1",
+        "title": "G2 30/36 Inches Light Weight Snowshoes Set with Trekking Poles, Anti-Slip Sole, Fast Ratchet Binding, for Women Men Youth (Blue/Green)",
+        "price": "$94.99",
+        "priceValue": 94.99,
+        "rating": 4.5,
+        "ratingsTotal": 55
+      },
+      {
+        "asin": "B001CZJIPA",
+        "title": "Yaktrax Walk Traction Cleats - 360-Degree Grip on Snow, Ice, & Multi-terrain Surfaces - Elastic Outer Band w/ Easy-On/Off Heel Tab & 1.2mm Zinc-coated Steel Coils - Abrasion & Rust Resistant - Unisex",
+        "price": "$20.88",
+        "priceValue": 20.88,
+        "rating": 4.4,
+        "ratingsTotal": 27262
+      },
+      {
+        "asin": "B09FYG4K6S",
+        "title": "Retrospec Drifter Snowshoes for Women & Men - Lightweight Aluminum Frame Snow Shoes with Double Ratchet Binding System, Heel Lifts & Carry Bag for All Terrain Hiking & Winter Sports",
+        "price": "$49.99",
+        "priceValue": 49.99,
+        "rating": 4.4,
+        "ratingsTotal": 740
+      },
+      {
+        "asin": "B0BF77C811",
+        "title": "Retrospec Drifter Snowshoes with Poles Bundle, Adult Snow Shoes for Hiking",
+        "price": "$89.99",
+        "priceValue": 89.99,
+        "rating": 4.4,
+        "ratingsTotal": 348
+      },
+      {
+        "asin": "B07H7KTRHK",
+        "title": "Yukon Charlie's Sherpa Snowshoe, Snowshoes for Men & Women, Snowshoeing Kits for All Skill Levels, Multiple Sizes & Models",
+        "price": "$118.37",
+        "priceValue": 118.37,
+        "rating": 4.4,
+        "ratingsTotal": 286
+      },
+      {
+        "asin": "B09TRYLY1H",
+        "title": "THE NORTH FACE Men's Chilkat V 400 Waterproof Snow Boot | 400g of Premium Insulation",
+        "price": "$170.00",
+        "priceValue": 170,
+        "rating": 4.4,
+        "ratingsTotal": 222
+      },
+      {
+        "asin": "B08ZXPRGZD",
+        "title": "G2 21/25/30 Inches Light Weight Snowshoes for Women Men Youth, Set with Trekking Poles, Tote Bag, Gaiters,Special Fast Ratchet Binding, Orang/Blue/Red Available",
+        "price": "$79.99",
+        "priceValue": 79.99,
+        "rating": 4.4,
+        "ratingsTotal": 149
+      },
+      {
+        "asin": "B09LLSRPR8",
+        "title": "Snowshoes,Lightweight Aluminum Frame,13-Point Heavy Duty Crampons,UV Shoe Decking, and Ratchet System for Secure Fit Complete with Carry Bag for Convenient Storage and Travel",
+        "price": "$49.99",
+        "priceValue": 49.99,
+        "rating": 4.4,
+        "ratingsTotal": 126
+      },
+      {
+        "asin": "B07V43CXLN",
+        "title": "Odoland 21/25/30 Inch Snowshoes with Trekking Poles for Men Women Youth, Waterproof Snow Leg Gaiters and Carrying Bag, Lightweight Aluminum, Heel Lift, Snow Shoes Easy to Wear",
+        "price": "$95.99",
+        "priceValue": 95.99,
+        "rating": 4.3,
+        "ratingsTotal": 1048
+      },
+      {
+        "asin": "B01N3RPXXD",
+        "title": "Sportsstuff Monsta Trax Kids Snowshoe for Boys and Girls",
+        "price": "$24.44",
+        "priceValue": 24.44,
+        "rating": 4,
+        "ratingsTotal": 566
+      },
+      {
+        "asin": "B0CKYJ7JJY",
+        "title": "Mini Short Ski Skates for Snow Pro Version",
+        "price": "$79.99",
+        "priceValue": 79.99,
+        "rating": 3.9,
+        "ratingsTotal": 69
+      }
+    ]
   }
 }
