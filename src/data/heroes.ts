@@ -156,6 +156,7 @@ export const HERO_IMAGES: Record<string, string> = {
   "best-camping-coolers-with-wheels": "/images/heroes/best-camping-coolers-with-wheels.jpg",
   "best-microspikes-traction-cleats": "/images/heroes/best-microspikes-traction-cleats.jpg",
   "best-budget-snowshoes": "/images/heroes/best-budget-snowshoes.jpg",
+  "best-camping-beanies-neck-gaiters": "/images/heroes/best-camping-beanies-neck-gaiters.jpg",
   default: "https://images.unsplash.com/photo-1598507690808-57594afea85f?w=1200&q=80",
 };
 

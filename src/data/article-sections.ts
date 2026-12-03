@@ -22,6 +22,20 @@ export interface CustomSection {
 }
 
 export const ARTICLE_CUSTOM_SECTIONS: Record<string, CustomSection[]> = {
+  "best-camping-beanies-neck-gaiters": [
+    {
+      type: "product-grid",
+      title: "Best Beanies and Neck Gaiters for Cold Camping Nights — Quick Comparison",
+      items: [
+        { label: "Carhartt Men's Iconic A18 Watch Cap Beanie", category: "", icon: "🏕️", asin: "B01C3LW2KO", link: "https://www.amazon.com/dp/B01C3LW2KO?tag=camprally-20" },
+        { label: "Carhartt Men's Knit Beanie", category: "", icon: "🏕️", asin: "B003E7GUZU", link: "https://www.amazon.com/dp/B003E7GUZU?tag=camprally-20" },
+        { label: "Carhartt Men's Fleece Hat", category: "", icon: "🏕️", asin: "B002G9UEJK", link: "https://www.amazon.com/dp/B002G9UEJK?tag=camprally-20" },
+        { label: "Wmcaps Winter Beanie for Men Women", category: "", icon: "🏕️", asin: "B0BBZWVRTZ", link: "https://www.amazon.com/dp/B0BBZWVRTZ?tag=camprally-20" },
+        { label: "Wmcaps Winter Beanie with Brim & Ear Flaps", category: "", icon: "🏕️", asin: "B0DKJVJW2Q", link: "https://www.amazon.com/dp/B0DKJVJW2Q?tag=camprally-20" },
+        { label: "Winter Beanie Hat for Men Women: Warm Fleece Lined Knit", category: "", icon: "🏕️", asin: "B09CTDTQ1D", link: "https://www.amazon.com/dp/B09CTDTQ1D?tag=camprally-20" },
+      ]
+    },
+  ],
   "best-budget-snowshoes": [
     {
       type: "product-grid",
