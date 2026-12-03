@@ -1,0 +1,59 @@
+{
+  "startedAt": "2026-12-03T14:00:00.127Z",
+  "finishedAt": "2026-12-03T14:06:31.658Z",
+  "outcome": "published",
+  "priceClaims": "ok",
+  "deadLinks": [
+    {
+      "asin": "B00BPWDMOS",
+      "status": "pending",
+      "attempts": 1,
+      "deadline": "2026-11-10T14:00:00.579Z",
+      "replacement": null
+    },
+    {
+      "asin": "B0FCFCNSZH",
+      "status": "unlinked",
+      "attempts": 0,
+      "deadline": "2026-11-11T14:00:00.509Z",
+      "replacement": "B0F43SPZCY"
+    },
+    {
+      "asin": "B0DS5CRTGK",
+      "status": "pending",
+      "attempts": 1,
+      "deadline": "2026-11-12T14:00:00.524Z",
+      "replacement": null
+    },
+    {
+      "asin": "B0033990ZQ",
+      "status": "pending",
+      "attempts": 1,
+      "deadline": "2026-11-13T14:00:00.546Z",
+      "replacement": null
+    }
+  ],
+  "reviewDegraded": {
+    "answered": 2,
+    "asked": 3,
+    "seats": "MiniMax-M3 pass, claude-opus-5-5 pass, gemini-3.6-flash no-answer"
+  },
+  "pull": {
+    "status": "up-to-date"
+  },
+  "slug": "best-camping-beanies-neck-gaiters",
+  "commit": "2dd1476",
+  "pushed": true,
+  "deployVerified": true,
+  "deploy": "not live yet (serving f875a11, expected 2dd1476) — 599s left\nnot live yet (serving f875a11, expected 2dd1476) — 584s left\nnot live yet (serving f875a11, expected 2dd1476) — 569s left\ndeploy verified after 4 attempt(s): serving 2dd1476 · home HTTP 200",
+  "indexNow": {
+    "ok": true,
+    "status": 200,
+    "submitted": 3
+  },
+  "pinned": {
+    "ok": true,
+    "id": "1152569729677482985"
+  },
+  "remaining": 17
+}
