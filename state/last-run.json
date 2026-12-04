@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-03T14:00:00.127Z",
-  "finishedAt": "2026-12-03T14:06:31.658Z",
+  "startedAt": "2026-12-04T14:00:00.115Z",
+  "finishedAt": "2026-12-04T14:11:58.595Z",
   "outcome": "published",
   "priceClaims": "ok",
   "deadLinks": [
@@ -33,19 +33,14 @@
       "replacement": null
     }
   ],
-  "reviewDegraded": {
-    "answered": 2,
-    "asked": 3,
-    "seats": "MiniMax-M3 pass, claude-opus-5-5 pass, gemini-3.6-flash no-answer"
-  },
   "pull": {
     "status": "up-to-date"
   },
-  "slug": "best-camping-beanies-neck-gaiters",
-  "commit": "2dd1476",
+  "slug": "how-to-keep-water-from-freezing-camping",
+  "commit": "d81e001",
   "pushed": true,
   "deployVerified": true,
-  "deploy": "not live yet (serving f875a11, expected 2dd1476) — 599s left\nnot live yet (serving f875a11, expected 2dd1476) — 584s left\nnot live yet (serving f875a11, expected 2dd1476) — 569s left\ndeploy verified after 4 attempt(s): serving 2dd1476 · home HTTP 200",
+  "deploy": "not live yet (serving 2a9e10c, expected d81e001) — 599s left\nnot live yet (serving 2a9e10c, expected d81e001) — 584s left\nnot live yet (serving 2a9e10c, expected d81e001) — 569s left\ndeploy verified after 4 attempt(s): serving d81e001 · home HTTP 200",
   "indexNow": {
     "ok": true,
     "status": 200,
@@ -53,7 +48,7 @@
   },
   "pinned": {
     "ok": true,
-    "id": "1152569729677482985"
+    "id": "1152569729677561153"
   },
-  "remaining": 17
+  "remaining": 16
 }
