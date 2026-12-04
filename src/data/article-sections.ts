@@ -22,6 +22,20 @@ export interface CustomSection {
 }
 
 export const ARTICLE_CUSTOM_SECTIONS: Record<string, CustomSection[]> = {
+  "how-to-keep-water-from-freezing-camping": [
+    {
+      type: "product-grid",
+      title: "How to Keep Water From Freezing When Winter Camping — Quick Comparison",
+      items: [
+        { label: "YETI Rambler 20 oz Stainless Steel Vacuum Insulated Tumbler", category: "", icon: "🏕️", asin: "B07FM5HLMF", link: "https://www.amazon.com/dp/B07FM5HLMF?tag=camprally-20" },
+        { label: "YETI Rambler 36 oz Bottle", category: "", icon: "🏕️", asin: "B0842S75K7", link: "https://www.amazon.com/dp/B0842S75K7?tag=camprally-20" },
+        { label: "YETI Rambler 26 oz Bottle", category: "", icon: "🏕️", asin: "B0842S56G8", link: "https://www.amazon.com/dp/B0842S56G8?tag=camprally-20" },
+        { label: "Takeya Actives Stainless Steel Water Bottle", category: "", icon: "🏕️", asin: "B071WYHFC9", link: "https://www.amazon.com/dp/B071WYHFC9?tag=camprally-20" },
+        { label: "64oz Insulated Water Bottle Leak Proof with Carrier Bag", category: "", icon: "🏕️", asin: "B0H6N6WRHK", link: "https://www.amazon.com/dp/B0H6N6WRHK?tag=camprally-20" },
+        { label: "STANLEY Quencher H2.0 Flow State Tumbler", category: "", icon: "🏕️", asin: "B0CRMWHW47", link: "https://www.amazon.com/dp/B0CRMWHW47?tag=camprally-20" },
+      ]
+    },
+  ],
   "best-camping-beanies-neck-gaiters": [
     {
       type: "product-grid",
