@@ -26476,5 +26476,141 @@
         "ratingsTotal": 8459
       }
     ]
+  },
+  "sleeping bag|1|50": {
+    "term": "sleeping bag",
+    "min": 1,
+    "max": 50,
+    "fetchedAt": "2026-12-05T14:00:26.397Z",
+    "results": [
+      {
+        "asin": "B0CVSGRFW8",
+        "title": "Coleman Kids 45°F Sleeping Bag, Lightweight Youth Camping Sleep Sack",
+        "price": "$48.49",
+        "priceValue": 48.49,
+        "rating": 4.7,
+        "ratingsTotal": 60
+      },
+      {
+        "asin": "B077XQDZW4",
+        "title": "MalloMe Sleeping Bags for Adults Cold Weather & Warm - Backpacking Camping Sleeping Bag for Kids 10-12, Girls, Boys - Lightweight Compact Camping Essentials Gear Accessories Hiking Sleep Must Haves",
+        "price": "$25.99",
+        "priceValue": 25.99,
+        "rating": 4.5,
+        "ratingsTotal": 17846
+      },
+      {
+        "asin": "B08DQQ6N95",
+        "title": "Sleeping Bags for Adults Backpacking Lightweight Waterproof- Cold Weather Sleeping Bag for Girls Boys Mens for Warm Camping Hiking Outdoor Travel Hunting with Compression Bags",
+        "price": "$24.99",
+        "priceValue": 24.99,
+        "rating": 4.5,
+        "ratingsTotal": 10952
+      },
+      {
+        "asin": "B0DQNPR4VD",
+        "title": "Sportneer Sleeping Bag, 3 Seasons Warm Cold Weather Sleeping Bags for Adults Kids Boys Girls with Compression Sack- Lightweight Camping Essentials Gear Accessories, Backpacking, Hiking",
+        "price": "$25.99",
+        "priceValue": 25.99,
+        "rating": 4.5,
+        "ratingsTotal": 4025
+      },
+      {
+        "asin": "B01N7RG05E",
+        "title": "REDCAMP Cotton Flannel Sleeping Bag for Camping Backpacking, Adults Cold Weather Envelope Sleeping Bags with 2/3/4/6lbs Filling",
+        "price": "$42.99",
+        "priceValue": 42.99,
+        "rating": 4.5,
+        "ratingsTotal": 3197
+      },
+      {
+        "asin": "B08QJCBG4C",
+        "title": "Sleeping Bags for Adults & Kids, Warm & Cool Weather, Lightweight Waterproof with Compression Bag, 3-4 Season for Camping, Hiking, Indoor & Outdoor Activities",
+        "price": "$19.99",
+        "priceValue": 19.99,
+        "rating": 4.5,
+        "ratingsTotal": 1248
+      },
+      {
+        "asin": "B09MMXW7VK",
+        "title": "Camping Sleeping Bag for Adults Kids Teens,Waterproof Lightweight",
+        "price": "$39.99",
+        "priceValue": 39.99,
+        "rating": 4.5,
+        "ratingsTotal": 1140
+      },
+      {
+        "asin": "B0DX6WYJF7",
+        "title": "Sleeping Bags for Adults, Lightweight and Machine Washable, Water Resistant Backpacking Camping Sleeping Bag for Warm Cold Weather, Camping Essentials for Hiking Travel",
+        "price": "$26.99",
+        "priceValue": 26.99,
+        "rating": 4.5,
+        "ratingsTotal": 1106
+      },
+      {
+        "asin": "B0GMQ1G7ZV",
+        "title": "Lightweight Sleeping Bags for Adults & Kids, 3-Season, Backpacking Compact | 3lb, Packs 8\"x14\". Zip Together for Double. 50-80°F. Hooded. Machine Washable. for Camping, sleepovers, Guests & Trips.",
+        "price": "$19.99",
+        "priceValue": 19.99,
+        "rating": 4.5,
+        "ratingsTotal": 211
+      },
+      {
+        "asin": "B0GDFKS4GG",
+        "title": "Cotton Flannel XXL Sleeping Bags for Adults Cold Weather",
+        "price": "$45.99",
+        "priceValue": 45.99,
+        "rating": 4.5,
+        "ratingsTotal": 190
+      },
+      {
+        "asin": "B0CVSDQXJB",
+        "title": "Coleman 50°F Sleeping Bag, Comfortable Youth Sleeping Bag for Sleepovers & Camping, Fits Children up to 5ft Tall, Glow in The Dark Design, Stuff Sack Included, Machine Washable",
+        "price": "$42.99",
+        "priceValue": 42.99,
+        "rating": 4.5,
+        "ratingsTotal": 151
+      },
+      {
+        "asin": "B0GMKVSMTK",
+        "title": "Sleeping Bags for Adults Cold Weather & Warm - Backpacking Camping Sleeping Bag for Kids 10-12, Girls, Boys - Lightweight Compact Camping Essentials Gear Accessories Hiking Sleep Must Haves",
+        "price": "$23.99",
+        "priceValue": 23.99,
+        "rating": 4.4,
+        "ratingsTotal": 221
+      },
+      {
+        "asin": "B09RF8D4HJ",
+        "title": "KingCamp Sleeping Bag for Adults Big & Tall 100% Flannel Sleeping Bag",
+        "price": "$49.86",
+        "priceValue": 49.86,
+        "rating": 4.3,
+        "ratingsTotal": 371
+      },
+      {
+        "asin": "B0CB93DVJ6",
+        "title": "Wind Tour 3 Season Lightweight Waterproof Sleeping Bag Indoor & Outdoor for Hiking Backpacking Camping Traveling",
+        "price": "$17.49",
+        "priceValue": 17.49,
+        "rating": 4.3,
+        "ratingsTotal": 162
+      },
+      {
+        "asin": "B0G62PLVS7",
+        "title": "Flannel Sleeping Bag for Adults Mens with Pillow, XL Cold Weather Sleeping Bag for 30 Degree 4 Season Camping Large Big and Tall Sleeping Bags with Compression Sack",
+        "price": "$39.99",
+        "priceValue": 39.99,
+        "rating": 4.3,
+        "ratingsTotal": 81
+      },
+      {
+        "asin": "B09P9YLL8W",
+        "title": "OBTANIM Sleeping Bags Portable Waterproof Camping Sleeping Bag for Adults Kids 4 Seasons Cold Weather or Warm Backpacking Hiking Travel Indoor Outdoor Use",
+        "price": "$18.49",
+        "priceValue": 18.49,
+        "rating": 4.2,
+        "ratingsTotal": 850
+      }
+    ]
   }
 }

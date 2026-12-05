@@ -447,3 +447,19 @@ best-hammock-underquilts-budget
 10 consecutive runs without publishing (reasons: queue-empty)
 
 
+
+## 2026-12-05T14:00:00.121Z — content-review
+
+Content review rejected best-camping-sleeping-bags-under-50 (attempt 1 of 2).
+Spec quarantined to specs/quarantine/best-camping-sleeping-bags-under-50-2026-12-05T14-00-00-121Z.json
+
+review panel: 3/3 answered (MiniMax-M3 flag-high, claude-opus-5-5 pass, gemini-3.6-flash pass) — best-camping-sleeping-bags-under-50
+
+best-camping-sleeping-bags-under-50
+  ✗ [high] cotton-for-warmth (body)
+      recommends cotton for warmth — cotton holds moisture and loses insulation when damp, the classic cold-weather mistake
+      "Check the REDCAMP Cotton Flannel Sleeping Bag on Amazon Warm & Cool Weather Sleeping Bag for Adults & Kids"
+  · note (1/3): Moving to a car with the engine off offers no heat and risks the camper becoming hypothermic inside a closed vehicle, so this advice could be dangerous; the safer guidance is to get out of the cold, get dry, add layers, or end the trip.
+  · note (1/3): This is backwards — a child in an oversized adult bag must warm the excess empty space, which actually makes the adult bag colder for the child, not that the child-sized bag is beneficial for that reason.
+  · note (1/3): This contradicts the later recommendation to wear dry synthetic or wool layers and is overly absolute, since cotton clothing can provide some warmth when dry; the accurate point is that cotton is a poor choice when damp.
+

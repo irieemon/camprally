@@ -1,0 +1,43 @@
+{
+  "startedAt": "2026-12-05T14:00:00.121Z",
+  "finishedAt": "2026-12-05T14:02:01.525Z",
+  "outcome": "blocked",
+  "priceClaims": "ok",
+  "deadLinks": [
+    {
+      "asin": "B00BPWDMOS",
+      "status": "pending",
+      "attempts": 1,
+      "deadline": "2026-11-10T14:00:00.579Z",
+      "replacement": null
+    },
+    {
+      "asin": "B0FCFCNSZH",
+      "status": "unlinked",
+      "attempts": 0,
+      "deadline": "2026-11-11T14:00:00.509Z",
+      "replacement": "B0F43SPZCY"
+    },
+    {
+      "asin": "B0DS5CRTGK",
+      "status": "pending",
+      "attempts": 1,
+      "deadline": "2026-11-12T14:00:00.524Z",
+      "replacement": null
+    },
+    {
+      "asin": "B0033990ZQ",
+      "status": "pending",
+      "attempts": 1,
+      "deadline": "2026-11-13T14:00:00.546Z",
+      "replacement": null
+    }
+  ],
+  "pull": {
+    "status": "up-to-date"
+  },
+  "reason": "content-review",
+  "slug": "best-camping-sleeping-bags-under-50",
+  "attempts": 1,
+  "message": "Content review rejected best-camping-sleeping-bags-under-50 (attempt 1 of 2).\nSpec quarantined to specs/quarantine/best-camping-sleeping-bags-under-50-2026-12-05T14-00-00-121Z.json\n\nreview panel: 3/3 answered (MiniMax-M3 flag-high, claude-opus-5-5 pass, gemini-3.6-flash pass) — best-camping-sleeping-bags-under-50\n\nbest-camping-sleeping-bags-under-50\n  ✗ [high] cotton-for-warmth (body)\n      recommends cotton for warmth — cotton holds moisture and loses insulation when damp, the classic cold-weather mistake\n      \"Check the REDCAMP Cotton Flannel Sleeping Bag on Amazon Warm & Cool Weather Sleeping Bag for Adults & Kids\"\n  · note (1/3): Moving to a car with the engine off offers no heat and risks the camper becoming hypothermic inside a closed vehicle, so this advice could be dangerous; the safer guidance is to get out of the cold, get dry, add layers, or end the trip.\n  · note (1/3): This is backwards — a child in an oversized adult bag must warm the excess empty space, which actually makes the adult bag colder for the child, not that the child-sized bag is beneficial for that reason.\n  · note (1/3): This contradicts the later recommendation to wear dry synthetic or wool layers and is overly absolute, since cotton clothing can provide some warmth when dry; the accurate point is that cotton is a poor choice when damp.\n"
+}
