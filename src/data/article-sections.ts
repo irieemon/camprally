@@ -22,6 +22,20 @@ export interface CustomSection {
 }
 
 export const ARTICLE_CUSTOM_SECTIONS: Record<string, CustomSection[]> = {
+  "best-camping-sleeping-bags-under-50": [
+    {
+      type: "product-grid",
+      title: "Best Camping Sleeping Bags Under $50 — Cheap Bags That Aren't Junk — Quick Comparison",
+      items: [
+        { label: "Coleman Kids 45°F Sleeping Bag", category: "", icon: "🏕️", asin: "B0CVSGRFW8", link: "https://www.amazon.com/dp/B0CVSGRFW8?tag=camprally-20" },
+        { label: "MalloMe Sleeping Bags for Adults Cold Weather & Warm", category: "", icon: "🏕️", asin: "B077XQDZW4", link: "https://www.amazon.com/dp/B077XQDZW4?tag=camprally-20" },
+        { label: "Sleeping Bags for Adults Backpacking Lightweight Waterproof", category: "", icon: "🏕️", asin: "B08DQQ6N95", link: "https://www.amazon.com/dp/B08DQQ6N95?tag=camprally-20" },
+        { label: "Sportneer Sleeping Bag", category: "", icon: "🏕️", asin: "B0DQNPR4VD", link: "https://www.amazon.com/dp/B0DQNPR4VD?tag=camprally-20" },
+        { label: "REDCAMP Cotton Flannel Sleeping Bag for Camping Backpacking", category: "", icon: "🏕️", asin: "B01N7RG05E", link: "https://www.amazon.com/dp/B01N7RG05E?tag=camprally-20" },
+        { label: "Sleeping Bags for Adults & Kids", category: "", icon: "🏕️", asin: "B08QJCBG4C", link: "https://www.amazon.com/dp/B08QJCBG4C?tag=camprally-20" },
+      ]
+    },
+  ],
   "how-to-keep-water-from-freezing-camping": [
     {
       type: "product-grid",
