@@ -26612,5 +26612,133 @@
         "ratingsTotal": 850
       }
     ]
+  },
+  "backpacking tent|1|150": {
+    "term": "backpacking tent",
+    "min": 1,
+    "max": 150,
+    "fetchedAt": "2026-12-07T14:01:42.282Z",
+    "results": [
+      {
+        "asin": "B07NVDNX3Q",
+        "title": "2/4 Person Camping Tent Lightweight Waterproof Backpacking Tent",
+        "price": "$69.99",
+        "priceValue": 69.99,
+        "rating": 4.6,
+        "ratingsTotal": 2365
+      },
+      {
+        "asin": "B093W1QPX7",
+        "title": "Naturehike Mongar 2 Person Backpacking Tent, 3 Season Camping Tent Ultralight Double Layer Free Standing Two Person Tents for Camping Hiking Cycling",
+        "price": "$119.00",
+        "priceValue": 119,
+        "rating": 4.6,
+        "ratingsTotal": 738
+      },
+      {
+        "asin": "B0CSDZ3R4S",
+        "title": "Kelty Late Start 2P Backpacking Tent – 2 Person Camping Shelter",
+        "price": "$149.95",
+        "priceValue": 149.95,
+        "rating": 4.6,
+        "ratingsTotal": 114
+      },
+      {
+        "asin": "B07D4J3J2R",
+        "title": "Clostnature 1/1.5/2/3/4/6 Person Lightweight Backpacking Tent, Camping Tent",
+        "price": "$67.99",
+        "priceValue": 67.99,
+        "rating": 4.5,
+        "ratingsTotal": 3042
+      },
+      {
+        "asin": "B0DJX7RT3H",
+        "title": "Naturehike Cloud-Up 2 Person Tent Lightweight Backpacking Tent with Footprint - Free Standing Ultralight Camping Hiking Backpack Tents Two Person Tent",
+        "price": "$113.05",
+        "priceValue": 113.05,
+        "rating": 4.5,
+        "ratingsTotal": 2401
+      },
+      {
+        "asin": "B082P6RMBC",
+        "title": "Kelty Grand Mesa Backpacking Tent, 2 or 4 Person, Aluminum Poles",
+        "price": "$149.95",
+        "priceValue": 149.95,
+        "rating": 4.5,
+        "ratingsTotal": 498
+      },
+      {
+        "asin": "B0B8HC5CGW",
+        "title": "1/2 Person 4 Season Backpacking Tent, Lightweight Waterproof Winter Tent",
+        "price": "$69.99",
+        "priceValue": 69.99,
+        "rating": 4.5,
+        "ratingsTotal": 428
+      },
+      {
+        "asin": "B0FVLLTDPG",
+        "title": "Night Cat Backpacking Tent 2 Persons 4 Persons with Aluminium Pole Double Layers Camping Tent Adults Rainproof Lightweight Easy Setup Two Doors Hiking Mountaineering",
+        "price": "$59.99",
+        "priceValue": 59.99,
+        "rating": 4.5,
+        "ratingsTotal": 371
+      },
+      {
+        "asin": "B0D7QG7QS2",
+        "title": "Coleman Skydome 4/6 Person Camping Tent with Full-Fly Weather Vestibule",
+        "price": "$129.99",
+        "priceValue": 129.99,
+        "rating": 4.5,
+        "ratingsTotal": 102
+      },
+      {
+        "asin": "B0DJ921Q71",
+        "title": "Naturehike Cloud-Up 1 Person Tent, Lightweight Backpacking Tents for One Man, Waterproof Ultralight One Person Tent for Camping Hiking Backpacking",
+        "price": "$99.99",
+        "priceValue": 99.99,
+        "rating": 4.4,
+        "ratingsTotal": 1311
+      },
+      {
+        "asin": "B0CCV98MM9",
+        "title": "Night Cat Upgraded Backpacking Tents 1 2 Persons Easy Clip Setup Camping Tent Adults Scouts Heavy Rainproof Compact Lightweight",
+        "price": "$43.72",
+        "priceValue": 43.72,
+        "rating": 4.4,
+        "ratingsTotal": 769
+      },
+      {
+        "asin": "B07WR1V29Y",
+        "title": "Night Cat Backpacking Tent for One 1 to 2 Persons Lightweight Waterproof Camping Hiking Tent for Adults Kids Scouts Easy Setup Single Layer 2.2x1.2m",
+        "price": "$39.99",
+        "priceValue": 39.99,
+        "rating": 4.3,
+        "ratingsTotal": 4032
+      },
+      {
+        "asin": "B0813M3VWZ",
+        "title": "1 Person Tent for Camping Hiking Mountain Hunting Backpacking Tents 4 Season Resistance to Windproof Rainproof and Waterproof",
+        "price": "$86.99",
+        "priceValue": 86.99,
+        "rating": 4.3,
+        "ratingsTotal": 1206
+      },
+      {
+        "asin": "B0D7QL1LHC",
+        "title": "Coleman Skydome 2/4/6/8 Person Camping Tent with 5-Minute Setup",
+        "price": "$124.99",
+        "priceValue": 124.99,
+        "rating": 4.3,
+        "ratingsTotal": 498
+      },
+      {
+        "asin": "B01IVRSGT0",
+        "title": "Wakeman Outdoors 2 Person Camping Tent with Rain Fly & Carrying Bag Shelter",
+        "price": "$22.99",
+        "priceValue": 22.99,
+        "rating": 4.2,
+        "ratingsTotal": 18115
+      }
+    ]
   }
 }

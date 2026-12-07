@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-06T14:00:00.117Z",
-  "finishedAt": "2026-12-06T14:08:34.228Z",
+  "startedAt": "2026-12-07T14:00:00.128Z",
+  "finishedAt": "2026-12-07T14:08:43.182Z",
   "outcome": "published",
   "priceClaims": "ok",
   "deadLinks": [
@@ -36,11 +36,11 @@
   "pull": {
     "status": "up-to-date"
   },
-  "slug": "best-camping-sleeping-bags-under-50",
-  "commit": "c834d33",
+  "slug": "best-backpacking-tents-under-150",
+  "commit": "0801b66",
   "pushed": true,
   "deployVerified": true,
-  "deploy": "not live yet (serving f8e87a4, expected c834d33) — 600s left\nnot live yet (serving f8e87a4, expected c834d33) — 584s left\ndeploy verified after 3 attempt(s): serving c834d33 · home HTTP 200",
+  "deploy": "not live yet (serving bcb7b98, expected 0801b66) — 600s left\nnot live yet (serving bcb7b98, expected 0801b66) — 584s left\ndeploy verified after 3 attempt(s): serving 0801b66 · home HTTP 200",
   "indexNow": {
     "ok": true,
     "status": 200,
@@ -48,7 +48,7 @@
   },
   "pinned": {
     "ok": true,
-    "id": "1152569729677728810"
+    "id": "1152569729677811228"
   },
-  "remaining": 15
+  "remaining": 14
 }
