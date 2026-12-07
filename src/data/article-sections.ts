@@ -22,6 +22,20 @@ export interface CustomSection {
 }
 
 export const ARTICLE_CUSTOM_SECTIONS: Record<string, CustomSection[]> = {
+  "best-backpacking-tents-under-150": [
+    {
+      type: "product-grid",
+      title: "Best Budget Backpacking Tents Under $150 — Quick Comparison",
+      items: [
+        { label: "2/4 Person Camping Tent Lightweight Waterproof Backpacking", category: "", icon: "🏕️", asin: "B07NVDNX3Q", link: "https://www.amazon.com/dp/B07NVDNX3Q?tag=camprally-20" },
+        { label: "Naturehike Mongar 2 Person Backpacking Tent", category: "", icon: "🏕️", asin: "B093W1QPX7", link: "https://www.amazon.com/dp/B093W1QPX7?tag=camprally-20" },
+        { label: "Kelty Late Start 2P Backpacking Tent", category: "", icon: "🏕️", asin: "B0CSDZ3R4S", link: "https://www.amazon.com/dp/B0CSDZ3R4S?tag=camprally-20" },
+        { label: "Clostnature 1/1.5/2/3/4/6 Person Lightweight Backpacking", category: "", icon: "🏕️", asin: "B07D4J3J2R", link: "https://www.amazon.com/dp/B07D4J3J2R?tag=camprally-20" },
+        { label: "Naturehike Cloud-Up 2 Person Tent Lightweight Backpacking", category: "", icon: "🏕️", asin: "B0DJX7RT3H", link: "https://www.amazon.com/dp/B0DJX7RT3H?tag=camprally-20" },
+        { label: "Kelty Grand Mesa Backpacking Tent", category: "", icon: "🏕️", asin: "B082P6RMBC", link: "https://www.amazon.com/dp/B082P6RMBC?tag=camprally-20" },
+      ]
+    },
+  ],
   "best-camping-sleeping-bags-under-50": [
     {
       type: "product-grid",

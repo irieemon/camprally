@@ -11230,6 +11230,112 @@ Whichever you choose, read the rating as the manufacturer's best case, plan for 
 *Related guides: [Best Budget Sleeping Pads Under $50 for Camping](/blog/best-budget-sleeping-pads-under-50) · [Sleeping Bag Liners — The Cheapest Way to Add Warmth](/blog/best-sleeping-bag-liners-camping) · [Best Budget Sleeping Bags for Cold Weather Camping + Cheap Ideas](/blog/best-budget-sleeping-bags-cold-weather)*
     `
   },
+
+  {
+    id: "art-114",
+    slug: "best-backpacking-tents-under-150",
+    title: "Best Budget Backpacking Tents Under $150",
+    excerpt: "Compare trail weight against packed weight, plus the key features like poles, vestibules, and condensation handling, so you can pick a budget backpacking tent under $150 that fits your hiking style and load.",
+    category: "Tents",
+    date: "2026-12-07",
+    author: "Camp Rally Team",
+    readTime: "7 min read",
+    content: `
+# Best Budget Backpacking Tents Under $150
+
+A backpacking tent has a different job than a car camping tent. You carry it on your back for hours, pitch it on whatever flat ground the trail gives you, and live in a small space if the weather turns. Car camping tents prioritize headroom and floor space. Backpacking tents prioritize carried weight, packed size, and how well they handle condensation and wind. If you plan to park next to your site, see our [budget car camping tent guide](/blog/best-budget-tents-under-100). If you're carrying your shelter in, read on.
+
+Every pick below is a 1-2 person style shelter or comes in a 2-person size. We stick to what each listing states. Where a listing gives a weight, check whether it's trail weight or packed weight before you compare.
+
+## How to Choose a Budget Backpacking Tent
+
+**Trail weight vs packed weight.** These two numbers get mixed up all the time, and budget listings don't always label them clearly. Trail weight (sometimes called minimum weight) is usually just the tent body, fly, and poles. Packed weight includes stakes, guylines, stuff sacks, and sometimes a footprint. The gap between them can be meaningful. If a listing gives one unlabeled number, assume it's the lighter figure until you confirm. Compare trail weight to trail weight, never trail weight to packed weight.
+
+**Packed size.** A tent that's light but bulky can still crowd your pack. Look at the packed dimensions and the pole segment length, since long folded poles are often what decides whether a tent fits inside your pack or gets strapped outside. Our guide on [how to pack light for camping](/blog/how-to-pack-light-camping) covers splitting a tent between two hikers. One person carries the body and fly, the other carries the poles.
+
+**Double-wall vs single-wall.** This matters more than most first-time buyers expect. Your breath and body heat put moisture into the air overnight, and that moisture condenses on the coolest surface it touches.
+- **Double-wall tents** have a breathable inner tent, often partly mesh, with a separate waterproof rainfly over it. Condensation forms on the inside of the fly, and the inner tent keeps it off you and your sleeping bag.
+- **Single-wall tents** combine both layers into one. They save weight, but condensation forms on the wall you'll brush against. That makes ventilation critical.
+For budget buyers and beginners, double-wall is the more forgiving design. Whatever you buy, pitch the fly taut, open the vents, and avoid camping in low, damp hollows.
+
+**Freestanding vs non-freestanding.** A freestanding tent holds its shape with poles alone, so you can pick it up and shake out dirt or move it before staking. It still needs stakes and guylines in wind. Freestanding designs are easier on rock, platforms, and hard ground.
+
+**Vestibule space.** The vestibule is the covered area between the inner tent and the fly door. That's where your boots and pack go, so they stay dry without cluttering the sleeping area. Two people with two packs need real vestibule space, ideally one on each side. Keep food and scented items out of both the tent and the vestibule. Use a bear canister or hang where the area requires it.
+
+**Floor protection.** Thin, light floors save weight but wear faster. A footprint helps, but it must be cut slightly smaller than the floor so it doesn't catch rain and funnel it underneath you. See our [budget tent footprint guide](/blog/best-tent-footprints-budget).
+
+## 2/4 Person Camping Tent Lightweight Waterproof Backpacking Tent
+
+This tent is listed as lightweight and waterproof, and it comes in 2-person and 4-person sizes. For backpacking, stick with the 2-person version. The 4-person size makes more sense for short walk-in trips where floor space matters more than weight.
+
+Before you buy, look at the listing's weight figure and check whether it's labeled trail or packed weight. Also check the rainfly coverage in the photos. A fly that stops well short of the ground protects less in wind-driven rain than one that comes close to the dirt. This is a reasonable entry point if you want a generic, simple shelter for fair-weather overnights and don't want to overthink it.
+
+**[Check the 2/4 Person Camping Tent Lightweight Waterproof Backpacking Tent on Amazon](https://www.amazon.com/dp/B07NVDNX3Q?tag=camprally-20)**
+
+## Naturehike Mongar 2 Person Backpacking Tent
+
+The Mongar's listing spells out exactly what backpackers look for:
+- 2-person capacity
+- 3-season rating
+- Double-layer construction
+- Freestanding design
+
+Double-layer construction means the inner tent stays separated from the fly, which is the condensation-friendly design described above. Freestanding means you can pitch it on hard or uneven sites where stakes struggle.
+
+It's marketed as ultralight and as suitable for cycling as well as hiking, so packed size should be manageable. Bikepackers care about that even more than backpackers. The trade-off with ultralight-marketed budget tents is usually fabric thickness, so treat the floor gently and consider a footprint. For a 2-person, 3-season double-wall freestanding shelter on a budget, the Mongar checks the important boxes.
+
+**[Check the Naturehike Mongar 2 Person Backpacking Tent on Amazon](https://www.amazon.com/dp/B093W1QPX7?tag=camprally-20)**
+
+## Kelty Late Start 2P Backpacking Tent
+
+Kelty is an established outdoor brand, and the Late Start 2P is sold specifically as a 2-person backpacking shelter. The name hints at its pitch: a tent you can get up quickly when you roll into camp late.
+
+Brand familiarity counts for something on a budget. Replacement parts, stakes, and customer support are usually easier to sort out with a long-standing brand than with a generic listing. Check the listing for the pole material, door count, and stated weight (again, trail or packed). Those three details will tell you whether it suits solo use with gear room or two hikers who don't mind sleeping close.
+
+**[Check the Kelty Late Start 2P Backpacking Tent on Amazon](https://www.amazon.com/dp/B0CSDZ3R4S?tag=camprally-20)**
+
+## Clostnature Lightweight Backpacking Tent
+
+Clostnature sells this tent as lightweight across a wide range of sizes, from 1 person up to 6. That range is useful because you can buy exactly the capacity you need. Solo hikers can choose the 1-person or 1.5-person version and save weight and pack space instead of carrying a 2-person tent alone.
+
+When you pick a size, remember that tent capacity ratings assume people sleeping shoulder to shoulder with gear outside. Many solo backpackers go with the 1.5-person size for room to bring the pack inside. Make sure the size you select matches the weight and packed dimensions you're reading, since these listings often cover several variants on one page.
+
+**[Check the Clostnature Lightweight Backpacking Tent on Amazon](https://www.amazon.com/dp/B07D4J3J2R?tag=camprally-20)**
+
+## Naturehike Cloud-Up 2 Person Tent
+
+The Cloud-Up is listed as:
+- 2-person capacity
+- Freestanding
+- Ultralight
+- Sold with a footprint
+
+The included footprint matters. A footprint protects a thin floor from abrasion, and buying one separately adds to the cost of a budget setup. When you use it, keep its edges tucked under the tent floor so rain can't pool between the layers.
+
+Freestanding plus a footprint makes this a practical package for rocky or gritty sites. As with any ultralight-marketed budget tent, confirm whether the weight on the listing includes the footprint. A lot of buyers plan to carry the footprint only when the ground calls for it.
+
+**[Check the Naturehike Cloud-Up 2 Person Tent on Amazon](https://www.amazon.com/dp/B0DJX7RT3H?tag=camprally-20)**
+
+## Kelty Grand Mesa Backpacking Tent
+
+The Grand Mesa comes in 2-person and 4-person versions, and the listing states aluminum poles. On a budget tent, that's the standout detail. Aluminum poles are generally more durable and less prone to snapping than the fiberglass poles common at lower prices, and pole failure is one of the most likely ways a cheap tent ends a trip early.
+
+Pick the 2-person version for backpacking. Like the Late Start, it carries the Kelty name, which helps with support and parts down the line. If durability matters more to you than shaving every ounce, the Grand Mesa is worth a close look.
+
+**[Check the Kelty Grand Mesa Backpacking Tent on Amazon](https://www.amazon.com/dp/B082P6RMBC?tag=camprally-20)**
+
+## Verdict
+
+- **Best all-round pick:** The **Naturehike Mongar**. Its listing confirms what matters most for backpacking: double-layer construction for condensation control, freestanding pitching, and a 3-season rating.
+- **Best package:** The **Naturehike Cloud-Up**, because it includes a footprint.
+- **Most durable poles:** The **Kelty Grand Mesa**, thanks to its aluminum poles and Kelty's support behind it.
+- **Best for solo hikers:** The **Clostnature**, since you can size down to a 1-person or 1.5-person version and skip the extra weight.
+
+Whatever you choose, compare weights only like for like, prioritize double-wall construction if condensation worries you, and practice pitching at home before your first trip.
+
+*Related guides: [How to Camp in the Rain: Tips for Staying Dry in Wet Weather](/blog/how-to-camp-in-rain) · [Best Budget Sleeping Pads Under $50 for Camping](/blog/best-budget-sleeping-pads-under-50) · [Best Budget Tent Stakes — The Cheap Upgrade That Keeps the Tent Standing](/blog/best-tent-stakes-budget)*
+    `
+  },
 ];
 
 export function getArticleBySlug(slug: string): Article | undefined {
