@@ -26740,5 +26740,325 @@
         "ratingsTotal": 18115
       }
     ]
+  },
+  "hiking daypack|1|50": {
+    "term": "hiking daypack",
+    "min": 1,
+    "max": 50,
+    "fetchedAt": "2026-12-08T14:02:28.366Z",
+    "results": [
+      {
+        "asin": "B0CD4KM2P3",
+        "title": "QT&QY 25L/45L Military Tactical Backpack For Men Molle Daypack 3 Day Bug Out Bag Hiking Rucksack With Bottle Holder",
+        "price": "$25.99",
+        "priceValue": 25.99,
+        "rating": 4.7,
+        "ratingsTotal": 8311
+      },
+      {
+        "asin": "B0D5YXZD6R",
+        "title": "Military Tactical Backpack for Men Waterproof Daypack 3 Day Assault Pack Molle Bag with Water Bottle Holder",
+        "price": "$26.99",
+        "priceValue": 26.99,
+        "rating": 4.7,
+        "ratingsTotal": 1809
+      },
+      {
+        "asin": "B0CYFHVC7P",
+        "title": "SKYSPER 15L/20L Foldable Hiking Backpack Lightweight Packable Travel Daypack with Chest Strap Small Folding Pack for Walking",
+        "price": "$19.96",
+        "priceValue": 19.96,
+        "rating": 4.7,
+        "ratingsTotal": 1674
+      },
+      {
+        "asin": "B01DNGEHP6",
+        "title": "ZOMAKE Lightweight Packable Backpack, Foldable Small Travel Day Pack",
+        "price": "$16.99",
+        "priceValue": 16.99,
+        "rating": 4.6,
+        "ratingsTotal": 20175
+      },
+      {
+        "asin": "B0131SE0KI",
+        "title": "SOG Specialty Knives & Tools Ninja Tactical Daypack Backpack, Olive Drab Green, One Size",
+        "price": "$33.99",
+        "priceValue": 33.99,
+        "rating": 4.6,
+        "ratingsTotal": 12952
+      },
+      {
+        "asin": "B09XK4KGH6",
+        "title": "SKYSPER Small Hiking Backpack, 20L Lightweight Travel Backpacks Hiking Daypack Rucksack Women Men for Trekking Backpacking Outdoor Sports",
+        "price": "$33.99",
+        "priceValue": 33.99,
+        "rating": 4.6,
+        "ratingsTotal": 6116
+      },
+      {
+        "asin": "B0BWJHF4YH",
+        "title": "SKYSPER Small Daypack 10L Hiking Backpack Packable Lightweight Travel Day Pack for Women Men",
+        "price": "$21.88",
+        "priceValue": 21.88,
+        "rating": 4.6,
+        "ratingsTotal": 4584
+      },
+      {
+        "asin": "B087R37LZ2",
+        "title": "WATERFLY Small Lightweight Packable Backpack: 20l Hiking Daypack Man Woman",
+        "price": "$21.57",
+        "priceValue": 21.57,
+        "rating": 4.6,
+        "ratingsTotal": 4050
+      },
+      {
+        "asin": "B09V81QSC6",
+        "title": "N NEVO RHINO Hydration Backpack, 18L Hiking Backpack with 3L Water Bladder",
+        "price": "$39.99",
+        "priceValue": 39.99,
+        "rating": 4.6,
+        "ratingsTotal": 2545
+      },
+      {
+        "asin": "B0D5HTT38V",
+        "title": "50L Military Tactical Backpack Large Day Backpack for Men Molle Army 3 Days Assault Pack Bug Out Bag Water Resistant and Heavy Duty Hiking Treeking Rucksack - Black",
+        "price": "$33.99",
+        "priceValue": 33.99,
+        "rating": 4.6,
+        "ratingsTotal": 2531
+      },
+      {
+        "asin": "B08P1STBZJ",
+        "title": "Mardingtop 25L Hiking Backpack,Lightweight Molle Tactical Backpack for Running,Hiking,Cycling,Motorcycle",
+        "price": "$39.99",
+        "priceValue": 39.99,
+        "rating": 4.6,
+        "ratingsTotal": 1336
+      },
+      {
+        "asin": "B0F313TTNH",
+        "title": "USA Patent Running Hydration Vest Backpack, Lightweight Chest Pack with 2.0L Water Bladder Bag Daypack for Hiking Running Cycling Race Marathon for Women Men",
+        "price": "$34.82",
+        "priceValue": 34.82,
+        "rating": 4.6,
+        "ratingsTotal": 1334
+      },
+      {
+        "asin": "B0BKQH39BJ",
+        "title": "Osprey Ultralight Collapsible Stuff Pack, Black OS",
+        "price": "$46.30",
+        "priceValue": 46.3,
+        "rating": 4.6,
+        "ratingsTotal": 1286
+      },
+      {
+        "asin": "B0FVKL68FF",
+        "title": "15L Small Hiking Backpack Travel Daypack Colorful Lightweight Packable Foldable Casual Backpack for Women Men",
+        "price": "$24.64",
+        "priceValue": 24.64,
+        "rating": 4.6,
+        "ratingsTotal": 276
+      },
+      {
+        "asin": "B0GHNF5YMR",
+        "title": "RealCool 20L Lightweight Hiking Backpack, Small Travel Daypack for Camping",
+        "price": "$29.99",
+        "priceValue": 29.99,
+        "rating": 4.6,
+        "ratingsTotal": 208
+      },
+      {
+        "asin": "B0G7W6FKRF",
+        "title": "Ultra-Light Soft Hiking Daypack With Cushioned Breathable Back Panel",
+        "price": "$14.99",
+        "priceValue": 14.99,
+        "rating": 4.6,
+        "ratingsTotal": 195
+      },
+      {
+        "asin": "B0GKLHR7XR",
+        "title": "G4Free 20L Packable Hiking Backpack for Women Men with Phone Pocket",
+        "price": "$24.99",
+        "priceValue": 24.99,
+        "rating": 4.6,
+        "ratingsTotal": 191
+      },
+      {
+        "asin": "B07T5D98RW",
+        "title": "WATERFLY Crossbody Sling Backpack Sling Bag Travel Hiking Chest Bag Daypack (Black)",
+        "price": "$21.24",
+        "priceValue": 21.24,
+        "rating": 4.5,
+        "ratingsTotal": 48545
+      },
+      {
+        "asin": "B07C3KNS5C",
+        "title": "4Monster Hiking Daypack,Water Resistant Lightweight Packable Backpack for Travel Camping Outdoor",
+        "price": "$19.99",
+        "priceValue": 19.99,
+        "rating": 4.5,
+        "ratingsTotal": 8181
+      },
+      {
+        "asin": "B09DRT16P9",
+        "title": "Teton Oasis Trailrunner Hydration Backpack – Lightweight Water Pack with 2L/3L Bladder for Hiking, Running, Cycling, Biking 18L/22L Sizes – Sewn-in Rain Cover – Fits Men and Women",
+        "price": "$44.99",
+        "priceValue": 44.99,
+        "rating": 4.5,
+        "ratingsTotal": 4309
+      },
+      {
+        "asin": "B09TR9LPKN",
+        "title": "Lightweight Hydration Backpack, Running Backpack with 2L Water Bladder",
+        "price": "$23.39",
+        "priceValue": 23.39,
+        "rating": 4.5,
+        "ratingsTotal": 4139
+      },
+      {
+        "asin": "B09P1HZRXH",
+        "title": "Maelstrom 40L Hiking Backpack, Lightweight Camping Daypack with Rain Cover",
+        "price": "$39.99",
+        "priceValue": 39.99,
+        "rating": 4.5,
+        "ratingsTotal": 3634
+      },
+      {
+        "asin": "B0B76Q78FQ",
+        "title": "Everfun Hydration Backpack 18L with Water Bladder 2L/3L Hiking Water Backpack Women Men Hydration Pack Insulated Lightweight Day Hydropack with Storage for Hiking, Biking, Running, Festival",
+        "price": "$39.99",
+        "priceValue": 39.99,
+        "rating": 4.5,
+        "ratingsTotal": 2794
+      },
+      {
+        "asin": "B0D7W1VXGX",
+        "title": "MIYCOO Ultralight Packable Backpack, 35L Water-Resistant Hiking Daypack",
+        "price": "$19.99",
+        "priceValue": 19.99,
+        "rating": 4.5,
+        "ratingsTotal": 2680
+      },
+      {
+        "asin": "B0D9511K96",
+        "title": "Eddie Bauer Stowaway Packable Backpack - Port, 20L",
+        "price": "$28.00",
+        "priceValue": 28,
+        "rating": 4.5,
+        "ratingsTotal": 1344
+      },
+      {
+        "asin": "B0CS2TM7S2",
+        "title": "Maelstrom Lightweight Hydration Hiking Backpack with 2L/3L Water Bladder",
+        "price": "$34.93",
+        "priceValue": 34.93,
+        "rating": 4.5,
+        "ratingsTotal": 1325
+      },
+      {
+        "asin": "B0DRNDJSZ6",
+        "title": "Maelstrom 40L Waterproof Hiking Backpack, Lightweight Travel Daypack",
+        "price": "$39.99",
+        "priceValue": 39.99,
+        "rating": 4.5,
+        "ratingsTotal": 717
+      },
+      {
+        "asin": "B0D5XWXR6G",
+        "title": "HIGH EXPERIENCE Small Hiking Backpack Packable Lightweight for Women Men",
+        "price": "$26.98",
+        "priceValue": 26.98,
+        "rating": 4.5,
+        "ratingsTotal": 529
+      },
+      {
+        "asin": "B0CM5LHPL1",
+        "title": "IX INOXTO Hiking Backpack, 26L/40L Waterproof Hiking Daypack with 3L Water Bladder and Rain Cover, Lightweight Travel Camping Backpack for Men Women (Khaki)",
+        "price": "$45.99",
+        "priceValue": 45.99,
+        "rating": 4.5,
+        "ratingsTotal": 517
+      },
+      {
+        "asin": "B0FPG4H9M2",
+        "title": "Seektop Packable Waterproof Hiking Backpack, 20L Lightweight Daypack",
+        "price": "$29.99",
+        "priceValue": 29.99,
+        "rating": 4.5,
+        "ratingsTotal": 243
+      },
+      {
+        "asin": "B08P356DZJ",
+        "title": "WATERFLY Lightweight Packable Hiking Backpack, 30L Day Pack Blue",
+        "price": "$26.99",
+        "priceValue": 26.99,
+        "rating": 4.4,
+        "ratingsTotal": 2047
+      },
+      {
+        "asin": "B0CYZ4TSCZ",
+        "title": "10L Small Hiking Backpack Travel Daypack Lightweight Packable Back Pack for Women Men(Orange)",
+        "price": "$25.99",
+        "priceValue": 25.99,
+        "rating": 4.4,
+        "ratingsTotal": 1213
+      },
+      {
+        "asin": "B0D6G1X43P",
+        "title": "15L Small Hiking Backpack for Men Women Foldable Packable Back Pack Ultralight Hiking Daypack for Travel Camping Outdoor, Beige",
+        "price": "$22.94",
+        "priceValue": 22.94,
+        "rating": 4.4,
+        "ratingsTotal": 1130
+      },
+      {
+        "asin": "B0D3PW2FXL",
+        "title": "35L Ultra Lightweight Foldable Packable Hiking Backpack",
+        "price": "$16.99",
+        "priceValue": 16.99,
+        "rating": 4.4,
+        "ratingsTotal": 1053
+      },
+      {
+        "asin": "B0CYGGYMB6",
+        "title": "WATERFLY Small Hiking Backpack: 12L Outdoor Daypack For Women Men Teenager",
+        "price": "$32.99",
+        "priceValue": 32.99,
+        "rating": 4.4,
+        "ratingsTotal": 685
+      },
+      {
+        "asin": "B0DW8FDWM4",
+        "title": "20L Small Hiking Backpack for Women Men Packable Daypack Dark Blue",
+        "price": "$11.99",
+        "priceValue": 11.99,
+        "rating": 4.4,
+        "ratingsTotal": 342
+      },
+      {
+        "asin": "B0F2T7TFFQ",
+        "title": "Small Hiking Backpack, 20L Lightweight Travel Backpacks For Men Women, Water Resistant Outdoor Day Pack, Ultralight Camping Daypack Backpacks Fit For Camping. (With Rain-cover)",
+        "price": "$29.99",
+        "priceValue": 29.99,
+        "rating": 4.4,
+        "ratingsTotal": 247
+      },
+      {
+        "asin": "B0CJHZKZHH",
+        "title": "40L Hiking Backpack Lightweight Daypack Waterproof Travel Camping Backpack for Men Women Sport Packable",
+        "price": "$24.99",
+        "priceValue": 24.99,
+        "rating": 4.3,
+        "ratingsTotal": 1409
+      },
+      {
+        "asin": "B0G5MPPRL7",
+        "title": "Hiking Backpack 15L Small Backpack Packable Day pack Water Resistant Lightweight Travel Backpack for Women Men with Shoulder Strap Pockets for Hiking Camping Outdoor, Black",
+        "price": "$25.19",
+        "priceValue": 25.19,
+        "rating": 4.3,
+        "ratingsTotal": 124
+      }
+    ]
   }
 }

@@ -463,3 +463,18 @@ best-camping-sleeping-bags-under-50
   · note (1/3): This is backwards — a child in an oversized adult bag must warm the excess empty space, which actually makes the adult bag colder for the child, not that the child-sized bag is beneficial for that reason.
   · note (1/3): This contradicts the later recommendation to wear dry synthetic or wool layers and is overly absolute, since cotton clothing can provide some warmth when dry; the accurate point is that cotton is a poor choice when damp.
 
+
+## 2026-12-08T14:00:00.115Z — content-review
+
+Content review rejected best-day-hiking-packs-under-50 (attempt 1 of 2).
+Spec quarantined to specs/quarantine/best-day-hiking-packs-under-50-2026-12-08T14-00-00-115Z.json
+
+review panel: 3/3 answered (MiniMax-M3 flag-low, claude-opus-5-5 pass, gemini-3.6-flash pass) — best-day-hiking-packs-under-50
+
+best-day-hiking-packs-under-50
+  ✗ [high] cotton-for-warmth (body)
+      recommends cotton for warmth — cotton holds moisture and loses insulation when damp, the classic cold-weather mistake
+      "Whichever you choose, confirm the listed capacity, check for a chest strap, and line the inside against rain. Then load it with enough water, a non-cotton warm "
+  · note (1/3): A sternum strap helps prevent shoulder straps from slipping, but it does not keep a pack's load from swinging; a hip belt or other load stabilization is generally needed.
+  · note (1/3): Thin, minimally ventilated fabric can trap more sweat against the back and offers less padding than a conventional pack, so less trapped sweat is not assured.
+
