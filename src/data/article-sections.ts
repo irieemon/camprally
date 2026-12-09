@@ -22,6 +22,20 @@ export interface CustomSection {
 }
 
 export const ARTICLE_CUSTOM_SECTIONS: Record<string, CustomSection[]> = {
+  "best-day-hiking-packs-under-50": [
+    {
+      type: "product-grid",
+      title: "Best Day Hiking Backpacks Under $50 — Quick Comparison",
+      items: [
+        { label: "QT&QY 25L/45L Military Tactical Backpack For Men Molle", category: "", icon: "🏕️", asin: "B0CD4KM2P3", link: "https://www.amazon.com/dp/B0CD4KM2P3?tag=camprally-20" },
+        { label: "Military Tactical Backpack for Men Waterproof Daypack 3 Day", category: "", icon: "🏕️", asin: "B0D5YXZD6R", link: "https://www.amazon.com/dp/B0D5YXZD6R?tag=camprally-20" },
+        { label: "SKYSPER 15L/20L Foldable Hiking Backpack Lightweight", category: "", icon: "🏕️", asin: "B0CYFHVC7P", link: "https://www.amazon.com/dp/B0CYFHVC7P?tag=camprally-20" },
+        { label: "ZOMAKE Lightweight Packable Backpack", category: "", icon: "🏕️", asin: "B01DNGEHP6", link: "https://www.amazon.com/dp/B01DNGEHP6?tag=camprally-20" },
+        { label: "SOG Specialty Knives & Tools Ninja Tactical Daypack Backpack", category: "", icon: "🏕️", asin: "B0131SE0KI", link: "https://www.amazon.com/dp/B0131SE0KI?tag=camprally-20" },
+        { label: "SKYSPER Small Hiking Backpack", category: "", icon: "🏕️", asin: "B09XK4KGH6", link: "https://www.amazon.com/dp/B09XK4KGH6?tag=camprally-20" },
+      ]
+    },
+  ],
   "best-backpacking-tents-under-150": [
     {
       type: "product-grid",

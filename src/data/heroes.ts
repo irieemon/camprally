@@ -160,6 +160,7 @@ export const HERO_IMAGES: Record<string, string> = {
   "how-to-keep-water-from-freezing-camping": "/images/heroes/how-to-keep-water-from-freezing-camping.jpg",
   "best-camping-sleeping-bags-under-50": "/images/heroes/best-camping-sleeping-bags-under-50.jpg",
   "best-backpacking-tents-under-150": "/images/heroes/best-backpacking-tents-under-150.jpg",
+  "best-day-hiking-packs-under-50": "/images/heroes/best-day-hiking-packs-under-50.jpg",
   default: "https://images.unsplash.com/photo-1598507690808-57594afea85f?w=1200&q=80",
 };
 
