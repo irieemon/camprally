@@ -22,6 +22,20 @@ export interface CustomSection {
 }
 
 export const ARTICLE_CUSTOM_SECTIONS: Record<string, CustomSection[]> = {
+  "best-camping-games-family": [
+    {
+      type: "product-grid",
+      title: "Best Camping Games for Families — Screen-Free Fun at the Campsite — Quick Comparison",
+      items: [
+        { label: "Bananagrams Classic Word Game", category: "", icon: "🏕️", asin: "1932188126", link: "https://www.amazon.com/dp/1932188126?tag=camprally-20" },
+        { label: "Taco Cat Goat Cheese Pizza Card Game", category: "", icon: "🏕️", asin: "B077Z1R28P", link: "https://www.amazon.com/dp/B077Z1R28P?tag=camprally-20" },
+        { label: "Regal Games Card Games for Kids", category: "", icon: "🏕️", asin: "B07JQ5W878", link: "https://www.amazon.com/dp/B07JQ5W878?tag=camprally-20" },
+        { label: "Bicycle Rider Back Playing Cards", category: "", icon: "🏕️", asin: "B09SDKSXLZ", link: "https://www.amazon.com/dp/B09SDKSXLZ?tag=camprally-20" },
+        { label: "The Chameleon Board Game: Award-Winning Catch The Traitors", category: "", icon: "🏕️", asin: "B09S3ZJJRM", link: "https://www.amazon.com/dp/B09S3ZJJRM?tag=camprally-20" },
+        { label: "Mount Cleverest® Original Edition", category: "", icon: "🏕️", asin: "B0B6B25BKW", link: "https://www.amazon.com/dp/B0B6B25BKW?tag=camprally-20" },
+      ]
+    },
+  ],
   "best-day-hiking-packs-under-50": [
     {
       type: "product-grid",
