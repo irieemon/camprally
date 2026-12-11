@@ -1,11 +1,11 @@
 {
-  "startedAt": "2026-12-10T11:37:00.099Z",
-  "finishedAt": "2026-12-10T11:39:30.574Z",
+  "startedAt": "2026-12-11T11:37:00.066Z",
+  "finishedAt": "2026-12-11T11:43:05.005Z",
   "outcome": "refreshed",
-  "products": 539,
-  "priced": 539,
-  "displayable": 538,
+  "products": 544,
+  "priced": 544,
+  "displayable": 543,
   "stale": 1,
-  "expiring": 2,
+  "expiring": 0,
   "priceClaims": "ok"
 }
