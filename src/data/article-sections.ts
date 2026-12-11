@@ -22,6 +22,20 @@ export interface CustomSection {
 }
 
 export const ARTICLE_CUSTOM_SECTIONS: Record<string, CustomSection[]> = {
+  "best-kids-camping-gear-budget": [
+    {
+      type: "product-grid",
+      title: "Best Budget Camping Gear for Kids — Quick Comparison",
+      items: [
+        { label: "Wise Owl Outfitters Kids Hammock", category: "", icon: "🏕️", asin: "B0734L94D2", link: "https://www.amazon.com/dp/B0734L94D2?tag=camprally-20" },
+        { label: "Campfire Stories Deck--For Kids!: Storytelling Games", category: "", icon: "🏕️", asin: "1680515756", link: "https://www.amazon.com/dp/1680515756?tag=camprally-20" },
+        { label: "EverBrite 6-Pack Mini Flashlights", category: "", icon: "🏕️", asin: "B071SJ6NBS", link: "https://www.amazon.com/dp/B071SJ6NBS?tag=camprally-20" },
+        { label: "Rock Painting Kit- Glow in The Dark Rock Kit", category: "", icon: "🏕️", asin: "B08HD89CX6", link: "https://www.amazon.com/dp/B08HD89CX6?tag=camprally-20" },
+        { label: "Meland Camping Play Set for Children 3-6", category: "", icon: "🏕️", asin: "B07Q4NFMNS", link: "https://www.amazon.com/dp/B07Q4NFMNS?tag=camprally-20" },
+        { label: "EverBrite Headlamp", category: "", icon: "🏕️", asin: "B09W9FJWJ5", link: "https://www.amazon.com/dp/B09W9FJWJ5?tag=camprally-20" },
+      ]
+    },
+  ],
   "best-camping-games-family": [
     {
       type: "product-grid",

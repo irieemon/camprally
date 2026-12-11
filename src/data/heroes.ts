@@ -162,6 +162,7 @@ export const HERO_IMAGES: Record<string, string> = {
   "best-backpacking-tents-under-150": "/images/heroes/best-backpacking-tents-under-150.jpg",
   "best-day-hiking-packs-under-50": "/images/heroes/best-day-hiking-packs-under-50.jpg",
   "best-camping-games-family": "/images/heroes/best-camping-games-family.jpg",
+  "best-kids-camping-gear-budget": "/images/heroes/best-kids-camping-gear-budget.jpg",
   default: "https://images.unsplash.com/photo-1598507690808-57594afea85f?w=1200&q=80",
 };
 
