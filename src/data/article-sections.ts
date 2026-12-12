@@ -22,6 +22,20 @@ export interface CustomSection {
 }
 
 export const ARTICLE_CUSTOM_SECTIONS: Record<string, CustomSection[]> = {
+  "best-dog-camping-gear-budget": [
+    {
+      type: "product-grid",
+      title: "Best Budget Camping Gear for Dogs — Quick Comparison",
+      items: [
+        { label: "Earth Rated Dog Poop Bags for Dogs", category: "", icon: "🏕️", asin: "B0088LIINY", link: "https://www.amazon.com/dp/B0088LIINY?tag=camprally-20" },
+        { label: "Modoker Weekend Dog Travel Bag Set with 2 Food Bags", category: "", icon: "🏕️", asin: "B08CTVFN15", link: "https://www.amazon.com/dp/B08CTVFN15?tag=camprally-20" },
+        { label: "Original Doggy Bag®", category: "", icon: "🏕️", asin: "B09GQRK5GL", link: "https://www.amazon.com/dp/B09GQRK5GL?tag=camprally-20" },
+        { label: "6 Set Dog Travel Bag", category: "", icon: "🏕️", asin: "B08XJ2QLZ2", link: "https://www.amazon.com/dp/B08XJ2QLZ2?tag=camprally-20" },
+        { label: "ARCA PET Dog First Aid Kit", category: "", icon: "🏕️", asin: "B097PLDD92", link: "https://www.amazon.com/dp/B097PLDD92?tag=camprally-20" },
+        { label: "Wilderdog Dog Bandana with Lightweight Quick Drying", category: "", icon: "🏕️", asin: "B0C5KBDBLL", link: "https://www.amazon.com/dp/B0C5KBDBLL?tag=camprally-20" },
+      ]
+    },
+  ],
   "best-kids-camping-gear-budget": [
     {
       type: "product-grid",

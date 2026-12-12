@@ -11647,6 +11647,108 @@ Get the sleep setup sorted first, then layer in the fun. Kids who have their own
 *Related guides: [Best Budget Kids' Sleeping Bags — Warm Enough, Sized Right](/blog/best-kids-sleeping-bags-budget) · [Camping With Kids — Making the First Trip One They Want to Repeat](/blog/camping-with-kids-first-trip) · [Best Camping Games for Families — Screen-Free Fun at the Campsite](/blog/best-camping-games-family)*
     `
   },
+
+  {
+    id: "art-118",
+    slug: "best-dog-camping-gear-budget",
+    title: "Best Budget Camping Gear for Dogs",
+    excerpt: "Learn which budget dog camping gear actually holds up on the trail and at the campsite, so you can outfit your pup for under a set budget without buying duds.",
+    category: "Pets",
+    date: "2026-12-12",
+    author: "Camp Rally Team",
+    readTime: "7 min read",
+    content: `
+# Best Budget Camping Gear for Dogs
+
+A dog at camp needs less gear than you might think, but the gear it does need has to work. Waste bags that tear, food that ends up scattered across the trunk, or a first aid kit buried somewhere at home can turn an easy weekend into a stressful one. This roundup covers affordable dog camping gear that solves real campsite problems: cleanup, feeding, organization, first aid, and staying visible and comfortable.
+
+If you're still building your packing list, start with our [Complete Camping With Dogs Checklist](/blog/camping-with-dogs-checklist). It covers the full list of what to bring and what to skip. This guide focuses on specific products worth buying.
+
+Before any trip, check your campground's pet rules. Many require leashes of a set maximum length, restrict dogs from trails or swim areas, or ban them from certain loops entirely. Some backcountry areas don't allow dogs at all.
+
+## How to Choose Camping Gear for Your Dog
+
+**Start with cleanup and containment.** Picking up after your dog is required almost everywhere, and Leave No Trace applies to pets too. Thick, leak-resistant waste bags matter more at camp than at home, because you may carry a full bag for a while before you reach a trash can.
+
+**Keep food organized and sealed.** Dog food draws wildlife the same way human food does. Store kibble and treats wherever the campground tells you to store your own food, such as a hard-sided vehicle, a food locker, or a bear canister where required. Never store it in the tent. A dedicated travel bag with sealed food containers makes that routine easy.
+
+**Look for bowls that pack flat.** A collapsible dog bowl takes up little room and clips onto a pack or bag. Bring two, one for food and one for water. Give your dog the same treated or carried water you drink. A dog drinking from streams or standing water can pick up the same parasites people do, so pack enough for both of you.
+
+**Plan for the ground.** Dogs lose heat into cold ground just like people do. A dog sleeping pad or a padded mat gives them a dedicated spot in the tent and keeps them off damp dirt. A pad built for people works too. Our [budget sleeping pads guide](/blog/best-budget-sleeping-pads-under-50) covers options. On cold nights, use a synthetic or wool blanket instead of cotton, because cotton holds moisture and stops insulating once it's damp.
+
+**Control and visibility.** A tie-out line or trolley lets your dog move around camp while staying secured. Always supervise a tied-out dog, and keep the line clear of fire rings, guy lines, and neighboring sites. A light-up collar or reflective gear helps you spot your dog after dark.
+
+**Paw protection.** Booties help on hot rock, sharp gravel, or ice. Most dogs need a few short practice sessions at home before they'll walk normally in them.
+
+**Never leave a dog in a vehicle.** Even with the windows cracked or in mild weather, a car interior can heat up dangerously fast. If your dog can't come along on an activity, plan for someone to stay with them at camp.
+
+## The Picks
+
+### Earth Rated Dog Poop Bags
+
+These are the most basic item on the list, and probably the one you'll use most. The listing describes 120 leak-proof, extra-thick bags on refill rolls, lavender-scented. Extra thickness matters at camp because you may be carrying a used bag back from a trail or holding it until you reach a dumpster. The scent helps a little if the bag is sitting in an outside pocket of your pack for a while.
+
+Bring more rolls than you think you need. Running out at a campground is a bad situation.
+
+**[Check the Earth Rated Dog Poop Bags on Amazon](https://www.amazon.com/dp/B0088LIINY?tag=camprally-20)**
+
+### Modoker Weekend Dog Travel Bag Set
+
+This is the most complete feeding setup in the roundup. According to the listing, the set includes a travel bag, two food bags, two bowls, and a mat, in black. That covers most of what you need to feed a dog for a weekend. The two food bags let you split kibble from treats, or pre-portion meals so you don't need to measure at camp.
+
+The included mat gives your dog a defined feeding spot instead of a dirt patch. Kibble that lands on a mat is easier to pick up than kibble scattered in the leaves, and that matters when wildlife is around.
+
+**[Check the Modoker Weekend Dog Travel Bag Set on Amazon](https://www.amazon.com/dp/B08CTVFN15?tag=camprally-20)**
+
+### Original Doggy Bag Dog Travel Bag
+
+The listing positions this as a dog travel bag for supplies, and it's also marketed as a gift item. The main appeal is having one dedicated bag that holds the leash, waste bags, food, and grooming items. When everything lives in one bag between trips, you're far less likely to arrive at camp without your dog's dinner.
+
+The listing title doesn't detail compartments or capacity, so check the product page to confirm it fits your dog's food volume before you buy. Since it's sold as a gift, it's also a practical present for a friend who camps with a dog.
+
+**[Check the Original Doggy Bag Dog Travel Bag on Amazon](https://www.amazon.com/dp/B09GQRK5GL?tag=camprally-20)**
+
+### 6 Set Dog Travel Bag
+
+The listing describes this as a large pet travel kit for supplies, sold as a six-piece set in grey. It's aimed at owners who want more room than a weekend bag offers, such as people on longer trips, households with multiple dogs, or anyone who packs toys, towels, and gear alongside food.
+
+The title doesn't spell out exactly what the six pieces are, so read the full listing to confirm what's included. If your trips run longer than a couple of nights, a larger kit like this keeps you from stuffing extras into your own bags.
+
+**[Check the 6 Set Dog Travel Bag on Amazon](https://www.amazon.com/dp/B08XJ2QLZ2?tag=camprally-20)**
+
+### ARCA PET Dog First Aid Kit
+
+The listing describes this as a pet emergency kit in a water-resistant pouch with high-visibility reflective material, made for hiking, backpacking, and camping. Water resistance helps when the kit is clipped to the outside of a pack in wet weather. The bright, reflective pouch is easier to find in a hurry, including after dark.
+
+A kit like this is for minor scrapes, cuts, and stabilizing a dog until you can get help. It does not replace a vet. Never give your dog human medication unless your vet has specifically told you to, because some common human drugs are dangerous for dogs. Before your trip, save the number of an emergency vet near your campsite. Ask your own vet what they'd want you to carry for your dog's size and health history. Our [camping first aid kits guide](/blog/best-camping-first-aid-kits-under-50) covers the human side of the same problem.
+
+**[Check the ARCA PET Dog First Aid Kit on Amazon](https://www.amazon.com/dp/B097PLDD92?tag=camprally-20)**
+
+### Wilderdog Dog Bandana
+
+This is the lightest item here, and it's partly for fun. According to the listing, it's made from a lightweight, quick-drying poly-blend mesh and comes in a camp-themed pattern. Because the material dries quickly, the bandana won't stay soggy after a creek crossing or a rainy morning.
+
+It's an accessory, not a warmth layer, so don't count on it for cold nights. It does make your dog easier to identify at a busy campground and gives them a bit of style for photos.
+
+**[Check the Wilderdog Dog Bandana on Amazon](https://www.amazon.com/dp/B0C5KBDBLL?tag=camprally-20)**
+
+## Verdict
+
+If you can only buy one thing, get the **Earth Rated Dog Poop Bags**. Cleanup is required, and running out is the most common dog-related camp failure.
+
+For feeding, the **Modoker Weekend Dog Travel Bag Set** is the most complete package. It includes food bags, bowls, and a mat, which covers storage, feeding, and keeping the site tidy.
+
+For more storage, compare the **Original Doggy Bag** and the **6 Set Dog Travel Bag**. Check each listing to see which matches your trip length and the number of dogs you're packing for.
+
+Every dog owner who hikes or camps away from town should carry the **ARCA PET Dog First Aid Kit**, along with a vet's phone number and a plan for reaching one.
+
+The **Wilderdog Dog Bandana** is optional but inexpensive and quick-drying.
+
+Add a collapsible bowl, a tie-out line, a light or reflective collar, and a pad for your dog to sleep on, and your dog is ready for camp. Check your campground's pet rules before you go, store all food the same way you store your own, and never leave your dog alone in a vehicle.
+
+*Related guides: [Complete Camping With Dogs Checklist](/blog/camping-with-dogs-checklist) · [Best Camping First Aid Kits Under $50](/blog/best-camping-first-aid-kits-under-50) · [How to Camp in Hot Weather Without Melting](/blog/how-to-camp-in-hot-weather)*
+    `
+  },
 ];
 
 export function getArticleBySlug(slug: string): Article | undefined {

@@ -3,6 +3,50 @@
   "storeUrl": "https://camprally.printify.me",
   "designs": [
     {
+      "slug": "cardinal-winter-camp",
+      "name": "Cardinal Winter Camp",
+      "subtitle": "the only other one up this early",
+      "image": "/images/merch/cardinal-winter-camp.jpg",
+      "imageKey": "6b1c3d8c7d8fb0524d065722::2026-12-11T18:14:51.235Z::Natural|Sand|Light Blue",
+      "fromCents": 2799,
+      "from": "$27.99",
+      "publishedAt": "2026-12-11T18:15:29.947Z",
+      "products": [
+        {
+          "kind": "tee",
+          "label": "T-shirt",
+          "url": "https://camprally.printify.me/product/35957994",
+          "priceCents": 3699,
+          "price": "$36.99",
+          "varies": true
+        },
+        {
+          "kind": "hoodie",
+          "label": "Hoodie",
+          "url": "https://camprally.printify.me/product/35958000",
+          "priceCents": 5399,
+          "price": "$53.99",
+          "varies": true
+        },
+        {
+          "kind": "tote",
+          "label": "Tote bag",
+          "url": "https://camprally.printify.me/product/35958013",
+          "priceCents": 3699,
+          "price": "$36.99",
+          "varies": false
+        },
+        {
+          "kind": "phone-case",
+          "label": "Phone case",
+          "url": "https://camprally.printify.me/product/35958016",
+          "priceCents": 2799,
+          "price": "$27.99",
+          "varies": true
+        }
+      ]
+    },
+    {
       "slug": "lantern-picnic-table",
       "name": "Lantern Picnic Table",
       "subtitle": "the campground after dinner",
