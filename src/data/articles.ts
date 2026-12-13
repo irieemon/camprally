@@ -11749,6 +11749,151 @@ Add a collapsible bowl, a tie-out line, a light or reflective collar, and a pad 
 *Related guides: [Complete Camping With Dogs Checklist](/blog/camping-with-dogs-checklist) · [Best Camping First Aid Kits Under $50](/blog/best-camping-first-aid-kits-under-50) · [How to Camp in Hot Weather Without Melting](/blog/how-to-camp-in-hot-weather)*
     `
   },
+
+  {
+    id: "art-119",
+    slug: "camping-meal-plan-family-week",
+    title: "A Week-Long Camping Meal Plan for a Family on a Budget",
+    excerpt: "Learn how to front-load fresh food, repeat easy breakfasts, and pick one-pot dinners so your five-person family can eat well for seven days at camp on a tight budget.",
+    category: "Cooking",
+    date: "2026-12-13",
+    author: "Camp Rally Team",
+    readTime: "6 min read",
+    content: `
+# A Week-Long Camping Meal Plan for a Family on a Budget
+
+Feeding five people for seven days at a campsite comes down to two things: eat the fresh food while it's still cold, then switch to shelf-stable meals that need only a pot of boiling water. This plan uses simple, repeatable meals, a cooler-first eating order, and a shopping list split by where each item rides. If you only have a weekend or want the bare-bones version, see [our budget camping meal plan guide](/blog/camping-meal-plans-budget-50).
+
+## How to Choose Meals for a Week at Camp
+
+**Front-load the perishables.** Ice doesn't last forever, and a cooler opened twenty times a day by kids warms fast. Plan days 1–3 around meat, eggs, and dairy. Days 4–7 run on oatmeal, canned soup, freeze-dried dinners, and pantry staples that don't care how warm the cooler gets.
+
+**Repeat breakfasts and lunches.** Nobody needs seven different breakfasts. Rotating two or three options cuts the shopping list, the packing, and the morning decisions.
+
+**Favor one-pot dinners.** Every extra pot means more dishwater to haul, heat, and dispose of properly. Freeze-dried pouches and canned soup cut cleanup to almost nothing.
+
+**Pre-freeze what you can.** Cook and freeze day-3 taco meat or pasta sauce at home. The frozen block acts as ice for the first two days, then thaws in time for dinner. For more on ice management, read [how to keep food cold camping](/blog/how-to-keep-food-cold-camping).
+
+**Give everyone their own utensils.** Five people sharing a drawer of mismatched forks means constant washing. A personal set per person keeps things moving.
+
+## The 7-Day Family Camping Meal Plan
+
+**Day 1 (arrival day)**
+- Lunch: Sandwiches made at home, eaten on the drive
+- Dinner: Burgers or hot dogs, chips, sliced watermelon
+
+**Day 2**
+- Breakfast: Scrambled eggs and bacon
+- Lunch: Deli turkey wraps, apples
+- Dinner: Sausages with peppers and onions, instant rice
+
+**Day 3**
+- Breakfast: Breakfast burritos (remaining eggs, cheese, salsa)
+- Lunch: Cheese quesadillas
+- Dinner: Pre-cooked taco meat (frozen at home), tortillas, shredded cheese
+
+**Day 4 (cooler-free from here)**
+- Breakfast: Instant oatmeal packets
+- Lunch: Peanut butter tortilla roll-ups, applesauce cups
+- Dinner: Freeze-dried beef stroganoff, canned green beans
+
+**Day 5**
+- Breakfast: Oatmeal cups
+- Lunch: Tuna pouches with crackers
+- Dinner: Freeze-dried chicken and mashed potatoes
+
+**Day 6**
+- Breakfast: Instant oatmeal packets with dried fruit
+- Lunch: PB&J, trail mix
+- Dinner: Chunky canned soup with crackers or a loaf of bread
+
+**Day 7 (pack-up day)**
+- Breakfast: Oatmeal cups (no dishes, fast teardown)
+- Lunch: Whatever's left, eaten on the road
+
+Cook everything at the picnic table on a level surface, well clear of anything that can burn.
+
+## Shopping List: Cooler vs Dry Box
+
+**Cooler (eat first)**
+- Ground beef for burgers and pre-cooked taco meat (freeze both)
+- Hot dogs and sausages
+- Two dozen eggs
+- Bacon
+- Deli turkey
+- Shredded and sliced cheese
+- Salsa
+- Bell peppers and onions
+- Butter or squeeze margarine
+
+**Dry box (lasts all week)**
+- Instant oatmeal packets and oatmeal cups
+- Freeze-dried dinner pouches
+- Canned soup and canned green beans
+- Tortillas and a loaf of bread
+- Instant rice
+- Peanut butter and jelly
+- Tuna pouches and crackers
+- Applesauce cups, dried fruit, trail mix
+- Chips, apples, watermelon
+- Coffee, cocoa, drink mix
+- Can opener, unless your cans have pull tabs
+
+Pack the dry box so dinners for days 4–7 sit on top in order. You'll grab the right meal without unpacking everything.
+
+## Storing Food Safely at Camp
+
+Keep the cooler in shade, drain meltwater, and add ice when you can. If raw meat or dairy has sat warm, throw it out instead of gambling on it. Plan to drink and cook only with water from a treated source or water you've filtered or boiled.
+
+Never keep food, snacks, or scented items in the tent. At night, store the cooler and dry box locked in the trunk, or in a bear canister or campground food locker where regulations require it. Rangers in bear country often have specific rules, so check before you arrive. Our guide to [bear canisters and food storage](/blog/best-bear-canisters-budget) covers what's accepted.
+
+## The Picks
+
+### Quatish Portable Silverware Set
+
+A reusable stainless steel fork and spoon set that stores in its own case. Buy one per family member so everyone keeps track of their own, and the case keeps clean utensils separate from dirty ones in the dish bin. Stainless steel holds up to campsite washing and won't snap the way plastic picnic forks do mid-meal.
+
+**[Check the Quatish Portable Silverware Set on Amazon](https://www.amazon.com/dp/B0CGV18G25?tag=camprally-20)**
+
+### Quaker Instant Oatmeal Variety Pack
+
+Forty-eight individual packets across four flavors. That's enough to cover several oatmeal breakfasts for five people, and the variety heads off the "I don't like this one" problem with kids. Packets are flat and light, so they tuck into gaps in the dry box.
+
+**[Check the Quaker Instant Oatmeal Variety Pack on Amazon](https://www.amazon.com/dp/B01KMHY4KM?tag=camprally-20)**
+
+### Quaker Instant Oatmeal Express Cups
+
+A pack of twelve 1.76-ounce cups in four flavors. The cup serves as the bowl, which matters on pack-up morning when you'd rather not wash anything. They take up more space than packets, so use them for the days when speed counts most.
+
+**[Check the Quaker Instant Oatmeal Express Cups on Amazon](https://www.amazon.com/dp/B01M3RZBFH?tag=camprally-20)**
+
+### Mountain House Beef Stroganoff with Noodles
+
+A 6-pack of freeze-dried beef stroganoff pouches. Boil water, prepare according to the package directions, and dinner happens with almost no cleanup. Check the servings listed on the pouch against your family's appetites; hungry teenagers may need more than the label suggests.
+
+**[Check the Mountain House Beef Stroganoff on Amazon](https://www.amazon.com/dp/B084NYCH6C?tag=camprally-20)**
+
+### Campbell's Chunky Sirloin Burger with Country Vegetables Soup
+
+An 8-pack of hearty canned soup with sirloin burger and vegetables. Cans don't need refrigeration, so they're ideal for the back half of the week. Pour into a pot, heat, and serve with bread or crackers. Cans are heavy, which matters little when you're car camping.
+
+**[Check the Campbell's Chunky Sirloin Burger Soup on Amazon](https://www.amazon.com/dp/B0B81RM16F?tag=camprally-20)**
+
+### Mountain House Chicken & Mashed Potato Dinner
+
+A freeze-dried chicken and mashed potato meal listed as gluten-free, which makes it a useful option if anyone in the family needs to avoid gluten. Like the stroganoff, it needs only hot water and the pouch. Rotate it with the stroganoff so the freeze-dried nights don't feel repetitive.
+
+**[Check the Mountain House Chicken & Mashed Potato Dinner on Amazon](https://www.amazon.com/dp/B08QXYDQRL?tag=camprally-20)**
+
+## Verdict
+
+A week of family camping meals stays cheap and simple when you eat in the right order. Spend the first three days on fresh food, then switch to oatmeal, canned soup, and freeze-dried dinners. The oatmeal variety pack and express cups handle breakfasts with minimal effort. The two Mountain House meals and the Chunky soup cover the cooler-free dinners. A stainless utensil set for each person keeps mealtime organized.
+
+Shop from the cooler and dry box lists, pre-freeze what you can, and keep every bite of food out of the tent. You'll eat well all week without a single dinner that takes more than one pot.
+
+*Related guides: [How to Keep Food Cold Camping — Ice Strategy, Not Just a Better Cooler](/blog/how-to-keep-food-cold-camping) · [Best Camp Kitchen Organization — Pack, Cook, and Clean Smarter](/blog/best-camp-kitchen-organization) · [Camp Dishwashing on a Budget — The Three-Bin Setup and Leave No Trace](/blog/best-camping-dish-washing-setup)*
+    `
+  },
 ];
 
 export function getArticleBySlug(slug: string): Article | undefined {

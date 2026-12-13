@@ -22,6 +22,20 @@ export interface CustomSection {
 }
 
 export const ARTICLE_CUSTOM_SECTIONS: Record<string, CustomSection[]> = {
+  "camping-meal-plan-family-week": [
+    {
+      type: "product-grid",
+      title: "A Week-Long Camping Meal Plan for a Family on a Budget — Quick Comparison",
+      items: [
+        { label: "Travel Utensils with Case", category: "", icon: "🏕️", asin: "B0CGV18G25", link: "https://www.amazon.com/dp/B0CGV18G25?tag=camprally-20" },
+        { label: "Quaker Instant Oatmeal", category: "", icon: "🏕️", asin: "B01KMHY4KM", link: "https://www.amazon.com/dp/B01KMHY4KM?tag=camprally-20" },
+        { label: "Quaker Instant Oatmeal Express Cups", category: "", icon: "🏕️", asin: "B01M3RZBFH", link: "https://www.amazon.com/dp/B01M3RZBFH?tag=camprally-20" },
+        { label: "Mountain House Beef Stroganoff with Noodles", category: "", icon: "🏕️", asin: "B084NYCH6C", link: "https://www.amazon.com/dp/B084NYCH6C?tag=camprally-20" },
+        { label: "Campbell's Chunky Sirloin Burger with Country Vegetables", category: "", icon: "🏕️", asin: "B0B81RM16F", link: "https://www.amazon.com/dp/B0B81RM16F?tag=camprally-20" },
+        { label: "Mountain House Chicken & Mashed Potato Dinner Gluten", category: "", icon: "🏕️", asin: "B08QXYDQRL", link: "https://www.amazon.com/dp/B08QXYDQRL?tag=camprally-20" },
+      ]
+    },
+  ],
   "best-dog-camping-gear-budget": [
     {
       type: "product-grid",
