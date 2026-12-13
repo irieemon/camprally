@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-12T14:00:00.088Z",
-  "finishedAt": "2026-12-12T14:04:33.113Z",
+  "startedAt": "2026-12-13T14:00:00.072Z",
+  "finishedAt": "2026-12-13T14:11:05.162Z",
   "outcome": "published",
   "priceClaims": "ok",
   "deadLinks": [
@@ -36,11 +36,11 @@
   "pull": {
     "status": "up-to-date"
   },
-  "slug": "best-dog-camping-gear-budget",
-  "commit": "83b32ca",
+  "slug": "camping-meal-plan-family-week",
+  "commit": "ec3a33c",
   "pushed": true,
   "deployVerified": true,
-  "deploy": "not live yet (serving 9ec94a6, expected 83b32ca) — 600s left\nnot live yet (serving 9ec94a6, expected 83b32ca) — 584s left\ndeploy verified after 3 attempt(s): serving 83b32ca · home HTTP 200",
+  "deploy": "not live yet (serving 222b90b, expected ec3a33c) — 600s left\nnot live yet (serving 222b90b, expected ec3a33c) — 584s left\ndeploy verified after 3 attempt(s): serving ec3a33c · home HTTP 200",
   "indexNow": {
     "ok": true,
     "status": 200,
@@ -48,7 +48,7 @@
   },
   "pinned": {
     "ok": true,
-    "id": "1152569729678208490"
+    "id": "1152569729678296449"
   },
-  "remaining": 10
+  "remaining": 9
 }

@@ -28369,5 +28369,340 @@
         "ratingsTotal": 3084
       }
     ]
+  },
+  "camping meal|1|": {
+    "term": "camping meal",
+    "min": 1,
+    "fetchedAt": "2026-12-13T14:08:23.860Z",
+    "results": [
+      {
+        "asin": "B0CGV18G25",
+        "title": "Travel Utensils with Case, Quatish Portable Silverware Set for Work, Stainless Steel Reusable Travel Cutlery Set, Fork and Spoon Set for Camping, Picnic, Gadgets, Lunch Box for Men, Black",
+        "price": "$7.98",
+        "priceValue": 7.98,
+        "rating": 4.8,
+        "ratingsTotal": 8052
+      },
+      {
+        "asin": "B01KMHY4KM",
+        "title": "Quaker Instant Oatmeal, 4 Flavor Variety Pack, Individual Packets, 48 Count",
+        "price": "$19.99",
+        "priceValue": 19.99,
+        "rating": 4.7,
+        "ratingsTotal": 26036
+      },
+      {
+        "asin": "B01M3RZBFH",
+        "title": "Quaker Instant Oatmeal Express Cups, 4 Flavor Variety Pack, 1.76 Ounce (Pack of 12)",
+        "price": "$11.88",
+        "priceValue": 11.88,
+        "rating": 4.7,
+        "ratingsTotal": 11072
+      },
+      {
+        "asin": "B084NYCH6C",
+        "title": "Mountain House Beef Stroganoff with Noodles | Freeze Dried Backpacking & Camping Food | 6-Pack",
+        "price": "$69.99",
+        "priceValue": 69.99,
+        "rating": 4.7,
+        "ratingsTotal": 5537
+      },
+      {
+        "asin": "B0B81RM16F",
+        "title": "Campbell's Chunky Sirloin Burger with Country Vegetables Soup (8 Pack)",
+        "price": "$10.98",
+        "priceValue": 10.98,
+        "rating": 4.7,
+        "ratingsTotal": 1631
+      },
+      {
+        "asin": "B08QXYDQRL",
+        "title": "Mountain House Chicken & Mashed Potato Dinner Gluten| Freeze Dried Backpacking & Camping Food | Survival & Emergency Food | Gluten-Free",
+        "price": "$133.95",
+        "priceValue": 133.95,
+        "rating": 4.7,
+        "ratingsTotal": 713
+      },
+      {
+        "asin": "B005ECO3H0",
+        "title": "Kraft Easy Mac and Cheese Dinner, 18 Packets, Original Flavor, 38.7 oz",
+        "price": "$6.98",
+        "priceValue": 6.98,
+        "rating": 4.6,
+        "ratingsTotal": 52785
+      },
+      {
+        "asin": "B00CQ77XB4",
+        "title": "Bumble Bee Snack On The Run! Original Tuna Salad Kit (Pack of 12)",
+        "price": "$17.84",
+        "priceValue": 17.84,
+        "rating": 4.6,
+        "ratingsTotal": 17047
+      },
+      {
+        "asin": "B089PMW6C3",
+        "title": "SpaghettiOs Canned Pasta with Meatballs, 15.6 oz Can (12 Pack)",
+        "price": "$11.80",
+        "priceValue": 11.8,
+        "rating": 4.6,
+        "ratingsTotal": 16789
+      },
+      {
+        "asin": "B00I9VBMLI",
+        "title": "Chef Boyardee Beef Ravioli, 15 oz, 4 Pack",
+        "price": "$5.24",
+        "priceValue": 5.24,
+        "rating": 4.6,
+        "ratingsTotal": 16013
+      },
+      {
+        "asin": "B0773TPF7M",
+        "title": "Power Up Premium Trail Mix - High Energy Trail Mix 14oz, Gluten Free, Vegan, Non-GMO",
+        "price": "$6.24",
+        "priceValue": 6.24,
+        "rating": 4.6,
+        "ratingsTotal": 13834
+      },
+      {
+        "asin": "B004F1LNDI",
+        "title": "Honey Stinger Organic Honey Waffle, Energy Stroopwafel for Exercise, Endurance and Performance, Sports Nutrition for Home & Gym, Pre and Post Workout, 16.96 Ounces (Pack of 16)",
+        "price": "$19.88",
+        "priceValue": 19.88,
+        "rating": 4.6,
+        "ratingsTotal": 12671
+      },
+      {
+        "asin": "B002UC9I3Q",
+        "title": "DINTY MOORE Beef Stew with Potatoes & Carrots, Canned Food, 15oz x12",
+        "price": "$29.28",
+        "priceValue": 29.28,
+        "rating": 4.6,
+        "ratingsTotal": 5741
+      },
+      {
+        "asin": "B084GVLG9B",
+        "title": "Mountain House Emergency Meal Assortment Kits, Freeze-Dried Survival Food Kit for Disaster Preparedness & Long-Term Storage, 30-Year Shelf Life",
+        "price": "$68.99",
+        "priceValue": 68.99,
+        "rating": 4.6,
+        "ratingsTotal": 862
+      },
+      {
+        "asin": "B0BY73BJMF",
+        "title": "Dish Wipes | A Soap-and-Water Alternative",
+        "price": "$12.95",
+        "priceValue": 12.95,
+        "rating": 4.6,
+        "ratingsTotal": 704
+      },
+      {
+        "asin": "B0DJTJ3FFF",
+        "title": "BIGHORN Butter Chicken & Rice, 6-Pack Freeze-Dried Backpacking Meals",
+        "price": "$99.95",
+        "priceValue": 99.95,
+        "rating": 4.6,
+        "ratingsTotal": 120
+      },
+      {
+        "asin": "B084P5C74R",
+        "title": "Mountain House Pasta Primavera Freeze Dried Backpacking & Camping Food 6-Pack",
+        "price": "$95.95",
+        "priceValue": 95.95,
+        "rating": 4.6,
+        "ratingsTotal": 79
+      },
+      {
+        "asin": "B004JTASAK",
+        "title": "READYWISE Emergency Food Survival Supply Entrée Bucket, 60 Servings",
+        "price": "$129.99",
+        "priceValue": 129.99,
+        "rating": 4.5,
+        "ratingsTotal": 10619
+      },
+      {
+        "asin": "B003OB0JHG",
+        "title": "Maruchan Instant Lunch Ramen Noodles, Cheddar Cheese Flavor – Japanese-Style Instant Noodle Soup, Easy Meal Ready in 3 Minutes – 2.25 Oz. (12 Pack)",
+        "price": "$6.72",
+        "priceValue": 6.72,
+        "rating": 4.5,
+        "ratingsTotal": 7356
+      },
+      {
+        "asin": "B08KSKC8NM",
+        "title": "READYWISE Emergency Survival Food Supply Protein Bucket, 296 Servings",
+        "price": "$259.99",
+        "priceValue": 259.99,
+        "rating": 4.5,
+        "ratingsTotal": 5656
+      },
+      {
+        "asin": "B0BM1KR4LJ",
+        "title": "Ready Hour, Fruit & Veggie Mix, Non-Perishable Freeze-Dried Food, 30-Year Shelf Life, Portable Emergency and Adventure Food Supply, Durable Flood Safe Container, 56 Servings",
+        "price": "$69.99",
+        "priceValue": 69.99,
+        "rating": 4.5,
+        "ratingsTotal": 2557
+      },
+      {
+        "asin": "B08BW99BH3",
+        "title": "Greenbelly Backpacking Meals | All Natural Hiking Meal Bars | 650 Calories & High Protein | Variety, 5 Count",
+        "price": "$49.00",
+        "priceValue": 49,
+        "rating": 4.5,
+        "ratingsTotal": 561
+      },
+      {
+        "asin": "B005A15YUU",
+        "title": "Chef's Banquet Food Storage Bucket Kit – Emergency Freeze Dried Meals – New Survival Supplies Variety Meal Pack - Camping Freeze Dried Food by Ready Project",
+        "price": "$249.95",
+        "priceValue": 249.95,
+        "rating": 4.5,
+        "ratingsTotal": 231
+      },
+      {
+        "asin": "B0DJTM4FYY",
+        "title": "BIGHORN BBQ Pulled Pork & Beans, 4-Pack Freeze-Dried Backpacking Meals",
+        "price": "$68.21",
+        "priceValue": 68.21,
+        "rating": 4.5,
+        "ratingsTotal": 117
+      },
+      {
+        "asin": "B0DJTJ5XSX",
+        "title": "BIGHORN Chicken Marsala Pasta, 6-Pack Freeze-Dried Backpacking Meals",
+        "price": "$99.95",
+        "priceValue": 99.95,
+        "rating": 4.5,
+        "ratingsTotal": 89
+      },
+      {
+        "asin": "B00B83LOE4",
+        "title": "Backpacker's Pantry Creme Brulee | 1-Pack",
+        "price": "$7.95",
+        "priceValue": 7.95,
+        "rating": 4.4,
+        "ratingsTotal": 1348
+      },
+      {
+        "asin": "B07BR7WY5G",
+        "title": "Peak Refuel Beef Pasta Marinara Freeze-Dried Meal, 49g Protein, 2 Servings",
+        "price": "$14.95",
+        "priceValue": 14.95,
+        "rating": 4.4,
+        "ratingsTotal": 1248
+      },
+      {
+        "asin": "B001GUP3UA",
+        "title": "Backpacker's Pantry Chana Masala | 1-Pack",
+        "price": "$9.99",
+        "priceValue": 9.99,
+        "rating": 4.4,
+        "ratingsTotal": 1103
+      },
+      {
+        "asin": "B0DJV3QDBV",
+        "title": "BIGHORN Mountain Food Mexican Style Birria and Rice - contains 6 packs | 12 servings | 210g Protein | 3,840 Calories - premium freeze dried meals for backpacking food - dehydrated camping food for backpacking meal - just add water - great taste",
+        "price": "$99.95",
+        "priceValue": 99.95,
+        "rating": 4.4,
+        "ratingsTotal": 107
+      },
+      {
+        "asin": "B001GUT4S2",
+        "title": "Backpacker's Pantry Pad Thai | 1-Pack",
+        "price": "$9.99",
+        "priceValue": 9.99,
+        "rating": 4.3,
+        "ratingsTotal": 1116
+      },
+      {
+        "asin": "B082YT3245",
+        "title": "Mountain House Mint Chocolate Chip Ice Cream Sandwich | Freeze Dried Backpacking & Camping Food | 6-Pack",
+        "price": "$27.99",
+        "priceValue": 27.99,
+        "rating": 4.3,
+        "ratingsTotal": 211
+      },
+      {
+        "asin": "B00I8QMI5I",
+        "title": "Backpacker's Pantry Cinnamon Apple Oats | 1-Pack",
+        "price": "$6.95",
+        "priceValue": 6.95,
+        "rating": 4.3,
+        "ratingsTotal": 170
+      },
+      {
+        "asin": "B0FL1FQFGQ",
+        "title": "Nomad Nutrition Caribbean Curry Pack of 4 | Instant Freeze Dried Backpacking & Camping Food | Plant-Based, Non-GMO Hiking Meals with High-Energy, Vegan | 112g - 4 Pack",
+        "price": "$49.99",
+        "priceValue": 49.99,
+        "rating": 4.3,
+        "ratingsTotal": 138
+      },
+      {
+        "asin": "B07KQNNW9K",
+        "title": "HORMEL COMPLEATS Protein Meals Variety Pack, Microwaveable, 7.5oz x5",
+        "price": "$14.78",
+        "priceValue": 14.78,
+        "rating": 4.2,
+        "ratingsTotal": 8180
+      },
+      {
+        "asin": "B0F22QVGXG",
+        "title": "Nomad Nutrition Chick'n Teriyaki Bowl | Instant Freeze Dried Backpacking & Camping Food | Plant-Based, Non-GMO Hiking Meals with High-Energy, Vegan | 112g - 1 Pack",
+        "price": "$14.49",
+        "priceValue": 14.49,
+        "rating": 4.2,
+        "ratingsTotal": 121
+      },
+      {
+        "asin": "B000SRK05K",
+        "title": "JIFFY POP Butter Flavored Popcorn, Stovetop Popping Pan, 4.5 oz.",
+        "price": "$2.43",
+        "priceValue": 2.43,
+        "rating": 4,
+        "ratingsTotal": 3637
+      },
+      {
+        "asin": "B00AAH6P66",
+        "title": "Backpacker's Pantry Shepherd's Potato Stew with Beef | 1-Pack",
+        "price": "$12.99",
+        "priceValue": 12.99,
+        "rating": 4,
+        "ratingsTotal": 472
+      },
+      {
+        "asin": "B07YXC8G3S",
+        "title": "Nomad Nutrition – Irish Shepherd’s Pie | High Energy, All Natural Ingredients | Gluten, Dairy & Palm Oil Free | Just Add Boiling Hot Water",
+        "price": "$13.99",
+        "priceValue": 13.99,
+        "rating": 4,
+        "ratingsTotal": 244
+      },
+      {
+        "asin": "B0BYGX3RD7",
+        "title": "Swanson Garlic and Herbs White Chunk Fully Cooked Chicken, Ready to Eat, Simple On-the-Go Meals, 2.6 OZ Pouch",
+        "price": "$1.98",
+        "priceValue": 1.98,
+        "rating": 3.8,
+        "ratingsTotal": 1037
+      },
+      {
+        "asin": "B0DJV4N9LL",
+        "title": "BIGHORN Mushroom Pasta, 4-Pack Freeze-Dried Backpacking Meals",
+        "price": "$68.21",
+        "priceValue": 68.21,
+        "rating": 3.8,
+        "ratingsTotal": 55
+      },
+      {
+        "asin": "B0FFGVR5SW",
+        "title": "HealSpot High Protein Ramen Noodles, 34-35g, 3 Broth Flavors, 6 Pack",
+        "price": "$23.99",
+        "priceValue": 23.99,
+        "rating": 3.6,
+        "ratingsTotal": 371
+      }
+    ]
   }
 }
