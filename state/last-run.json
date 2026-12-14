@@ -1,8 +1,9 @@
 {
-  "startedAt": "2026-12-13T14:00:00.072Z",
-  "finishedAt": "2026-12-13T14:11:05.162Z",
-  "outcome": "published",
+  "startedAt": "2026-12-14T14:00:00.075Z",
+  "finishedAt": "2026-12-14T14:09:52.537Z",
+  "outcome": "deferred",
   "priceClaims": "ok",
+  "runsSincePublish": 1,
   "deadLinks": [
     {
       "asin": "B00BPWDMOS",
@@ -36,19 +37,7 @@
   "pull": {
     "status": "up-to-date"
   },
-  "slug": "camping-meal-plan-family-week",
-  "commit": "ec3a33c",
-  "pushed": true,
-  "deployVerified": true,
-  "deploy": "not live yet (serving 222b90b, expected ec3a33c) — 600s left\nnot live yet (serving 222b90b, expected ec3a33c) — 584s left\ndeploy verified after 3 attempt(s): serving ec3a33c · home HTTP 200",
-  "indexNow": {
-    "ok": true,
-    "status": 200,
-    "submitted": 3
-  },
-  "pinned": {
-    "ok": true,
-    "id": "1152569729678296449"
-  },
-  "remaining": 9
+  "reason": "hero-rejected",
+  "slug": "no-cook-camping-meals",
+  "message": "The vision check rejected all three generated heroes (off-topic, text, or not a photo). The next cycle retries."
 }

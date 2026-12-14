@@ -28704,5 +28704,428 @@
         "ratingsTotal": 371
       }
     ]
+  },
+  "camping food|1|": {
+    "term": "camping food",
+    "min": 1,
+    "fetchedAt": "2026-12-14T14:08:36.778Z",
+    "results": [
+      {
+        "asin": "B00PC5CI8K",
+        "title": "Rice Krispies Treats Crispy Marshmallow Squares, Kids Snacks, Cereal Bars, Original, 12.4oz Box (16 Bars)",
+        "price": "$4.96",
+        "priceValue": 4.96,
+        "rating": 4.8,
+        "ratingsTotal": 81912
+      },
+      {
+        "asin": "B001EQ5NHE",
+        "title": "SPAM Classic Canned Meat, Protein Food, Shelf Stable Food, 12oz x12",
+        "price": "$37.67",
+        "priceValue": 37.67,
+        "rating": 4.8,
+        "ratingsTotal": 12482
+      },
+      {
+        "asin": "B000KOUK6A",
+        "title": "Idahoan® Buttery Homestyle® Mashed Potatoes, 4 oz (Pack of 12)",
+        "price": "$15.36",
+        "priceValue": 15.36,
+        "rating": 4.8,
+        "ratingsTotal": 8635
+      },
+      {
+        "asin": "B0B1P69996",
+        "title": "GoGo squeeZ No Sugar Added Jurassic Fruit & veggieZ Applesauce, 20 Count",
+        "price": "$14.79",
+        "priceValue": 14.79,
+        "rating": 4.8,
+        "ratingsTotal": 5543
+      },
+      {
+        "asin": "B07QFPNYF6",
+        "title": "CLIF Kid Zbar - Iced Oatmeal Cookie - Soft Baked Whole Grain Snack Bars - USDA Organic - Non-GMO - Plant-Based - 1.27 oz. (18 Pack)",
+        "price": "$14.97",
+        "priceValue": 14.97,
+        "rating": 4.8,
+        "ratingsTotal": 1403
+      },
+      {
+        "asin": "B00MIK4GCS",
+        "title": "Maruchan Instant Lunch Ramen Noodles, Chicken Flavor – (12 Pack)",
+        "price": "$5.31",
+        "priceValue": 5.31,
+        "rating": 4.7,
+        "ratingsTotal": 38659
+      },
+      {
+        "asin": "B01KMHY4KM",
+        "title": "Quaker Instant Oatmeal, 4 Flavor Variety Pack, Individual Packets, 48 Count",
+        "price": "$19.99",
+        "priceValue": 19.99,
+        "rating": 4.7,
+        "ratingsTotal": 26041
+      },
+      {
+        "asin": "B0881XTCR3",
+        "title": "South Chicago Packing 100% Pure Wagyu Beef Tallow, 42 Ounces – Paleo & Keto Friendly Cooking Fat for Searing, Sautéing & Frying",
+        "price": "$32.99",
+        "priceValue": 32.99,
+        "rating": 4.7,
+        "ratingsTotal": 20166
+      },
+      {
+        "asin": "B07K236FV4",
+        "title": "RITZ Peanut Butter Sandwich Crackers, 4g Protein, 48 Snack Packs",
+        "price": "$25.14",
+        "priceValue": 25.14,
+        "rating": 4.7,
+        "ratingsTotal": 16942
+      },
+      {
+        "asin": "B071G6PFDR",
+        "title": "Slim Jim Smoked Jerky Meat Snack Sticks, Original Flavor, 0.28 oz., 46-ct",
+        "price": "$12.62",
+        "priceValue": 12.62,
+        "rating": 4.7,
+        "ratingsTotal": 16520
+      },
+      {
+        "asin": "B07S96LX7T",
+        "title": "Nature's Garden Trail Mix Snack Pack 57.6oz (48x1.2oz), Individual Servings",
+        "price": "$35.99",
+        "priceValue": 35.99,
+        "rating": 4.7,
+        "ratingsTotal": 12594
+      },
+      {
+        "asin": "B01M3RZBFH",
+        "title": "Quaker Instant Oatmeal Express Cups, 4 Flavor Variety Pack, 1.76 Ounce (Pack of 12)",
+        "price": "$11.88",
+        "priceValue": 11.88,
+        "rating": 4.7,
+        "ratingsTotal": 11076
+      },
+      {
+        "asin": "B0096I5DJU",
+        "title": "Augason Farms Pasteurized Dried Whole Egg Powder Can",
+        "price": "$93.99",
+        "priceValue": 93.99,
+        "rating": 4.7,
+        "ratingsTotal": 10925
+      },
+      {
+        "asin": "B019YHSNGC",
+        "title": "Bumble Bee Chunk Light Tuna in Water, 5 oz (Pack of 24)",
+        "price": "$23.36",
+        "priceValue": 23.36,
+        "rating": 4.7,
+        "ratingsTotal": 6735
+      },
+      {
+        "asin": "B0CXQ6QP2B",
+        "title": "CLIF Protein Energy Bars, Crunchy Peanut Butter, 11g Protein, 15 ct",
+        "price": "$17.42",
+        "priceValue": 17.42,
+        "rating": 4.7,
+        "ratingsTotal": 3193
+      },
+      {
+        "asin": "B084C73DLK",
+        "title": "Mountain House Chili Mac with Beef & Freeze-Dried Food for Camping, 10 Servings, 30-Year Shelf-Life",
+        "price": "$59.99",
+        "priceValue": 59.99,
+        "rating": 4.7,
+        "ratingsTotal": 1017
+      },
+      {
+        "asin": "B08QYG65SZ",
+        "title": "Mountain House Chicken & Mashed Potato Dinner Gluten| Freeze Dried Backpacking & Camping Food | Survival & Emergency Food | Gluten-Free",
+        "price": "$24.95",
+        "priceValue": 24.95,
+        "rating": 4.7,
+        "ratingsTotal": 713
+      },
+      {
+        "asin": "B07NR7694X",
+        "title": "Jack Link's Beef Jerky Multipack - Original - 0.625 oz (20 Pack)",
+        "price": "$31.98",
+        "priceValue": 31.98,
+        "rating": 4.6,
+        "ratingsTotal": 39470
+      },
+      {
+        "asin": "B00649MYJG",
+        "title": "Jack Link's Original Beef Jerky Sticks - 0.92 oz (20 Pack)",
+        "price": "$15.98",
+        "priceValue": 15.98,
+        "rating": 4.6,
+        "ratingsTotal": 24725
+      },
+      {
+        "asin": "B08DX4JCKQ",
+        "title": "Wonderful Pistachios No Shells, 3 Flavors Mixed Variety Pack of 9 (0.75 Ounce), Roasted & Salted Nuts (4), Chili (3), Honey (2), Protein Snacks, Gluten Free, Healthy Snacks Variety Pack for Adults, Stocking Stuffers for Adults",
+        "price": "$9.49",
+        "priceValue": 9.49,
+        "rating": 4.6,
+        "ratingsTotal": 19191
+      },
+      {
+        "asin": "B00CQ77XB4",
+        "title": "Bumble Bee Snack On The Run! Original Tuna Salad Kit (Pack of 12)",
+        "price": "$17.84",
+        "priceValue": 17.84,
+        "rating": 4.6,
+        "ratingsTotal": 17048
+      },
+      {
+        "asin": "B089PMW6C3",
+        "title": "SpaghettiOs Canned Pasta with Meatballs, 15.6 oz Can (12 Pack)",
+        "price": "$11.80",
+        "priceValue": 11.8,
+        "rating": 4.6,
+        "ratingsTotal": 16800
+      },
+      {
+        "asin": "B0773TPF7M",
+        "title": "Power Up Premium Trail Mix - High Energy Trail Mix 14oz, Gluten Free, Vegan, Non-GMO",
+        "price": "$6.24",
+        "priceValue": 6.24,
+        "rating": 4.6,
+        "ratingsTotal": 13840
+      },
+      {
+        "asin": "B004F1LNDI",
+        "title": "Honey Stinger Organic Honey Waffle, Energy Stroopwafel for Exercise, Endurance and Performance, Sports Nutrition for Home & Gym, Pre and Post Workout, 16.96 Ounces (Pack of 16)",
+        "price": "$19.88",
+        "priceValue": 19.88,
+        "rating": 4.6,
+        "ratingsTotal": 12675
+      },
+      {
+        "asin": "B002UC9I3Q",
+        "title": "DINTY MOORE Beef Stew with Potatoes & Carrots, Canned Food, 15oz x12",
+        "price": "$29.28",
+        "priceValue": 29.28,
+        "rating": 4.6,
+        "ratingsTotal": 5747
+      },
+      {
+        "asin": "B07MTQ39GC",
+        "title": "Chomps Original Beef Chomplings, Grass-Fed & Finished, 24ct, Protein Snack",
+        "price": "$29.57",
+        "priceValue": 29.57,
+        "rating": 4.6,
+        "ratingsTotal": 3957
+      },
+      {
+        "asin": "B000WH5XDA",
+        "title": "Betty Crocker Bisquick Shake 'n Pour Pancake Mix, Buttermilk, 10.6 oz",
+        "price": "$3.82",
+        "priceValue": 3.82,
+        "rating": 4.6,
+        "ratingsTotal": 3711
+      },
+      {
+        "asin": "B07BR2J6FH",
+        "title": "Peak Refuel Chicken Alfredo Freeze-Dried Meal, 48g Protein, 2 Servings",
+        "price": "$13.95",
+        "priceValue": 13.95,
+        "rating": 4.6,
+        "ratingsTotal": 1777
+      },
+      {
+        "asin": "B0BY73BJMF",
+        "title": "Dish Wipes | A Soap-and-Water Alternative",
+        "price": "$12.95",
+        "priceValue": 12.95,
+        "rating": 4.6,
+        "ratingsTotal": 704
+      },
+      {
+        "asin": "B0CQD5MNQ5",
+        "title": "TASTY BITE Indian Ready Meal Variety Pack (8 Pack)",
+        "price": "$40.31",
+        "priceValue": 40.31,
+        "rating": 4.6,
+        "ratingsTotal": 514
+      },
+      {
+        "asin": "B0764LMP4T",
+        "title": "Genova Premium Lite Yellowfin Tuna in Water, Wild Caught, Solid Light, 5 oz. Can (Pack of 12)",
+        "price": "$32.64",
+        "priceValue": 32.64,
+        "rating": 4.6,
+        "ratingsTotal": 154
+      },
+      {
+        "asin": "B0GN44VL3B",
+        "title": "MadeGood Chewy Granola Bars Variety Pack, 36-Pack Snack Bars",
+        "price": "$32.99",
+        "priceValue": 32.99,
+        "rating": 4.6,
+        "ratingsTotal": 75
+      },
+      {
+        "asin": "B004JTASAK",
+        "title": "READYWISE Emergency Food Survival Supply Entrée Bucket, 60 Servings",
+        "price": "$129.99",
+        "priceValue": 129.99,
+        "rating": 4.5,
+        "ratingsTotal": 10623
+      },
+      {
+        "asin": "B08KSKC8NM",
+        "title": "READYWISE Emergency Survival Food Supply Protein Bucket, 296 Servings",
+        "price": "$259.99",
+        "priceValue": 259.99,
+        "rating": 4.5,
+        "ratingsTotal": 5657
+      },
+      {
+        "asin": "B0BM1KR4LJ",
+        "title": "Ready Hour, Fruit & Veggie Mix, Non-Perishable Freeze-Dried Food, 30-Year Shelf Life, Portable Emergency and Adventure Food Supply, Durable Flood Safe Container, 56 Servings",
+        "price": "$69.99",
+        "priceValue": 69.99,
+        "rating": 4.5,
+        "ratingsTotal": 2558
+      },
+      {
+        "asin": "B091KJY648",
+        "title": "Peak Refuel Biscuits and Sausage Gravy Freeze-Dried Breakfast, 34g Protein",
+        "price": "$14.95",
+        "priceValue": 14.95,
+        "rating": 4.5,
+        "ratingsTotal": 1579
+      },
+      {
+        "asin": "B07VXKB34L",
+        "title": "Peak Refuel Chicken Pesto Pasta Freeze-Dried Camping Meal, 43g Protein",
+        "price": "$14.95",
+        "priceValue": 14.95,
+        "rating": 4.5,
+        "ratingsTotal": 1275
+      },
+      {
+        "asin": "B07BRBB75X",
+        "title": "Peak Refuel Sweet Pork and Rice Freeze-Dried Meal, 40g Protein, 2 Servings",
+        "price": "$13.95",
+        "priceValue": 13.95,
+        "rating": 4.5,
+        "ratingsTotal": 1220
+      },
+      {
+        "asin": "B07BQYXWX1",
+        "title": "Peak Refuel Chicken Teriyaki Rice Freeze-Dried Camping Meal, 40g Protein",
+        "price": "$13.95",
+        "priceValue": 13.95,
+        "rating": 4.5,
+        "ratingsTotal": 1136
+      },
+      {
+        "asin": "B09FFXR2VV",
+        "title": "The Only Bean Crunchy Dry Roasted Edamame Snacks (Sea Salt), Healthy High Protein(12g) Keto Food, Low Carb Gluten Free Office Vegan Food 100 Calorie Snack Pack, 0.9oz 10 Pack",
+        "price": "$14.97",
+        "priceValue": 14.97,
+        "rating": 4.4,
+        "ratingsTotal": 18468
+      },
+      {
+        "asin": "B0173GV8ZY",
+        "title": "StarKist Snack-To-Go Classic Tuna Salad, 3.6oz Kit, 12-Pack",
+        "price": "$12.64",
+        "priceValue": 12.64,
+        "rating": 4.4,
+        "ratingsTotal": 3481
+      },
+      {
+        "asin": "B07BR7WY5G",
+        "title": "Peak Refuel Beef Pasta Marinara Freeze-Dried Meal, 49g Protein, 2 Servings",
+        "price": "$14.95",
+        "priceValue": 14.95,
+        "rating": 4.4,
+        "ratingsTotal": 1249
+      },
+      {
+        "asin": "B07L4HQF8F",
+        "title": "Backpacker's Pantry Chana Masala | 6-Pack",
+        "price": "$59.94",
+        "priceValue": 59.94,
+        "rating": 4.4,
+        "ratingsTotal": 1103
+      },
+      {
+        "asin": "B0BX7GNPCQ",
+        "title": "Backpacker's Pantry Fettuccine Alfredo with Chicken | 1-Pack",
+        "price": "$12.95",
+        "priceValue": 12.95,
+        "rating": 4.4,
+        "ratingsTotal": 64
+      },
+      {
+        "asin": "B0FFTMB7WD",
+        "title": "Momofuku Soy & Scallion Ramen Noodles by David Chang, 4 Pack of Restaurant Quality Instant Noodles Now with More Sauce & 10g of Protein",
+        "price": "$8.99",
+        "priceValue": 8.99,
+        "rating": 4.3,
+        "ratingsTotal": 2579
+      },
+      {
+        "asin": "B001GUT4S2",
+        "title": "Backpacker's Pantry Pad Thai | 1-Pack",
+        "price": "$9.99",
+        "priceValue": 9.99,
+        "rating": 4.3,
+        "ratingsTotal": 1116
+      },
+      {
+        "asin": "B07L4J4KY5",
+        "title": "Backpacker's Pantry Cinnamon Apple Oats | 6-Pack",
+        "price": "$41.94",
+        "priceValue": 41.94,
+        "rating": 4.3,
+        "ratingsTotal": 170
+      },
+      {
+        "asin": "B0CV9RDLSD",
+        "title": "Backpacker's Pantry Pesto Pasta with Chicken | 6-Pack",
+        "price": "$77.94",
+        "priceValue": 77.94,
+        "rating": 4.3,
+        "ratingsTotal": 84
+      },
+      {
+        "asin": "B09K2MYDPD",
+        "title": "Nature's Turn Freeze-Dried Mega Variety Fruit Crisps, 16 Bags (0.53oz Each)",
+        "price": "$36.99",
+        "priceValue": 36.99,
+        "rating": 4.2,
+        "ratingsTotal": 826
+      },
+      {
+        "asin": "B01J4IUWVA",
+        "title": "Duke's Pork Chorizo & Lime Smoked Shorty Sausages, 5 oz.",
+        "price": "$6.25",
+        "priceValue": 6.25,
+        "rating": 4.1,
+        "ratingsTotal": 3721
+      },
+      {
+        "asin": "B0CV4K8N8X",
+        "title": "Backpacker's Pantry Drunken Noodles with Chicken | 1-Pack",
+        "price": "$12.99",
+        "priceValue": 12.99,
+        "rating": 4.1,
+        "ratingsTotal": 90
+      },
+      {
+        "asin": "B000SRK05K",
+        "title": "JIFFY POP Butter Flavored Popcorn, Stovetop Popping Pan, 4.5 oz.",
+        "price": "$2.43",
+        "priceValue": 2.43,
+        "rating": 4,
+        "ratingsTotal": 3638
+      }
+    ]
   }
 }
