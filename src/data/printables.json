@@ -3,6 +3,16 @@
   "storeUrl": "https://camprally.gumroad.com",
   "products": [
     {
+      "slug": "camping-season-reservation-planner",
+      "title": "Camping Season Planner & Reservation Tracker",
+      "subtitle": "Plan your whole camping year, catch every reservation window, and never miss a cancellation deadline again.",
+      "price": "$7",
+      "priceCents": 700,
+      "pages": 13,
+      "url": "https://camprally.gumroad.com/l/camping-season-reservation-planner",
+      "image": "/images/printables/camping-season-reservation-planner.jpg"
+    },
+    {
       "slug": "van-life-trip-planner",
       "title": "Van Life Route & Overnight Planner",
       "subtitle": "Map every mile, log every stop, and keep your rig road-ready with one organized planner you can print and use anywhere.",

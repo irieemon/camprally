@@ -1,9 +1,9 @@
 {
-  "startedAt": "2026-12-14T14:00:00.075Z",
-  "finishedAt": "2026-12-14T14:09:52.537Z",
+  "startedAt": "2026-12-15T14:00:00.074Z",
+  "finishedAt": "2026-12-15T14:08:23.703Z",
   "outcome": "deferred",
   "priceClaims": "ok",
-  "runsSincePublish": 1,
+  "runsSincePublish": 2,
   "deadLinks": [
     {
       "asin": "B00BPWDMOS",
