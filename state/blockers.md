@@ -478,3 +478,9 @@ best-day-hiking-packs-under-50
   · note (1/3): A sternum strap helps prevent shoulder straps from slipping, but it does not keep a pack's load from swinging; a hip belt or other load stabilization is generally needed.
   · note (1/3): Thin, minimally ventilated fabric can trap more sweat against the back and offers less padding than a conventional pack, so less trapped sweat is not assured.
 
+
+## 2026-12-16T14:00:00.099Z — stalled: hero-rejected
+
+3 consecutive runs without publishing (reasons: hero-rejected)
+
+The vision check rejected all three generated heroes (off-topic, text, or not a photo). The next cycle retries.
