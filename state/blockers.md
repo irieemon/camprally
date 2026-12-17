@@ -484,3 +484,9 @@ best-day-hiking-packs-under-50
 3 consecutive runs without publishing (reasons: hero-rejected)
 
 The vision check rejected all three generated heroes (off-topic, text, or not a photo). The next cycle retries.
+
+## 2026-12-17T14:00:00.101Z — stalled: hero-rejected
+
+4 consecutive runs without publishing (reasons: hero-rejected)
+
+The vision check rejected all three generated heroes (off-topic, text, or not a photo). The next cycle retries.
