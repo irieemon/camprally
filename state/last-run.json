@@ -1,9 +1,9 @@
 {
-  "startedAt": "2026-12-17T14:00:00.101Z",
-  "finishedAt": "2026-12-17T14:03:45.656Z",
+  "startedAt": "2026-12-18T14:00:00.092Z",
+  "finishedAt": "2026-12-18T14:09:33.882Z",
   "outcome": "deferred",
   "priceClaims": "ok",
-  "runsSincePublish": 4,
+  "runsSincePublish": 5,
   "deadLinks": [
     {
       "asin": "B00BPWDMOS",
@@ -40,7 +40,7 @@
   "reason": "hero-rejected",
   "slug": "no-cook-camping-meals",
   "message": "The vision check rejected all three generated heroes (off-topic, text, or not a photo). The next cycle retries.",
-  "stalledSince": "4 consecutive runs without publishing",
+  "stalledSince": "5 consecutive runs without publishing",
   "stalledReasons": [
     "hero-rejected"
   ]

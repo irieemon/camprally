@@ -3,6 +3,16 @@
   "storeUrl": "https://camprally.gumroad.com",
   "products": [
     {
+      "slug": "outdoor-adventure-challenge-journal",
+      "title": "Year of Adventure Outdoor Challenge Journal",
+      "subtitle": "Turn a vague wish to get outside more into twelve months of real trails, new campsites, fresh skills and nights under the stars you can actually count.",
+      "price": "$6",
+      "priceCents": 600,
+      "pages": 13,
+      "url": "https://camprally.gumroad.com/l/outdoor-adventure-challenge-journal",
+      "image": "/images/printables/outdoor-adventure-challenge-journal.jpg"
+    },
+    {
       "slug": "camping-season-reservation-planner",
       "title": "Camping Season Planner & Reservation Tracker",
       "subtitle": "Plan your whole camping year, catch every reservation window, and never miss a cancellation deadline again.",

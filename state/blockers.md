@@ -490,3 +490,9 @@ The vision check rejected all three generated heroes (off-topic, text, or not a 
 4 consecutive runs without publishing (reasons: hero-rejected)
 
 The vision check rejected all three generated heroes (off-topic, text, or not a photo). The next cycle retries.
+
+## 2026-12-18T14:00:00.092Z — stalled: hero-rejected
+
+5 consecutive runs without publishing (reasons: hero-rejected)
+
+The vision check rejected all three generated heroes (off-topic, text, or not a photo). The next cycle retries.
