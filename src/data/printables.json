@@ -3,6 +3,16 @@
   "storeUrl": "https://camprally.gumroad.com",
   "products": [
     {
+      "slug": "camping-gear-inventory-maintenance-log",
+      "title": "Camping Gear Inventory & Off-Season Care Log",
+      "subtitle": "Know what you own, where it lives, and what needs fixing, so every piece of gear is ready the moment camping season returns.",
+      "price": "$5",
+      "priceCents": 500,
+      "pages": 12,
+      "url": "https://camprally.gumroad.com/l/camping-gear-inventory-maintenance-log",
+      "image": "/images/printables/camping-gear-inventory-maintenance-log.jpg"
+    },
+    {
       "slug": "outdoor-adventure-challenge-journal",
       "title": "Year of Adventure Outdoor Challenge Journal",
       "subtitle": "Turn a vague wish to get outside more into twelve months of real trails, new campsites, fresh skills and nights under the stars you can actually count.",
