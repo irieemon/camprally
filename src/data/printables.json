@@ -3,6 +3,16 @@
   "storeUrl": "https://camprally.gumroad.com",
   "products": [
     {
+      "slug": "desert-camping-checklist-pack",
+      "title": "Desert Camping Checklist Pack",
+      "subtitle": "Pack, plan your water, and set up camp for hot sun, strong wind, and cold desert nights.",
+      "price": "$4",
+      "priceCents": 400,
+      "pages": 12,
+      "url": "https://camprally.gumroad.com/l/desert-camping-checklist-pack",
+      "image": null
+    },
+    {
       "slug": "camping-gear-inventory-maintenance-log",
       "title": "Camping Gear Inventory & Off-Season Care Log",
       "subtitle": "Know what you own, where it lives, and what needs fixing, so every piece of gear is ready the moment camping season returns.",
